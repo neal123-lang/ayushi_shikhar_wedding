@@ -340,13 +340,13 @@ const page = () => {
               opacity="0.25"
             />
           </svg>
-          <Image
+          {/* <Image
             src="/Shubham & Deeksha_Logo.png"
             alt="Thank You"
             width={220}
             height={200}
             className="mx-auto mb-6"
-          />
+          /> */}
 
           {/* Main Text */}
           <p className="mb-4 font-calligraphy text-4xl leading-relaxed text-[#af4a4a] md:text-4xl">

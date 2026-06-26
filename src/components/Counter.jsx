@@ -60,23 +60,23 @@ export default function Counter() {
   return (
     <section className="relative overflow-hidden bg-[#fdf0e8] px-6 py-16 md:py-20">
       <div className="relative text-center">
-        <Clock size={28} className="mx-auto mb-3 text-[#af4a4a] " />
+        <Clock size={28} className="mx-auto mb-3 text-[#931f36] " />
         {/* Heading */}
-        <h2 className="mb-3 font-calligraphy text-4xl text-[#af4a4a] md:text-5xl">
+        <h2 className="mb-3 font-calligraphy text-5xl text-[#931f36] md:text-5xl">
           Counting Down to Forever
         </h2>
 
         {/* Divider */}
         <div className="my-6 flex items-center justify-center gap-3">
-          <div className="h-px w-16 bg-[#af4a4a]/30" />
+          <div className="h-px w-16 bg-[#931f36]/30" />
 
           <Heart
             size={10}
             fill="currentColor"
-            className="text-[#af4a4a]"
+            className="text-[#931f36]"
           />
 
-          <div className="h-px w-16 bg-[#af4a4a]/30" />
+          <div className="h-px w-16 bg-[#931f36]/30" />
         </div>
 
         {/* Countdown */}
@@ -85,7 +85,7 @@ export default function Counter() {
           {/* Days */}
           <div className="text-center">
             <div className="mb-2 rounded-lg border border-[#b88f3d33] bg-[#b88f3d1a] px-4 py-3 backdrop-blur-sm md:px-6 md:py-4">
-              <div className="font-body text-xl font-bold text-[#af4a4a] md:text-2xl">
+              <div className="font-body text-xl font-bold text-[#931f36] md:text-2xl">
                 {timeLeft.days}
               </div>
             </div>
@@ -97,7 +97,7 @@ export default function Counter() {
           {/* Hours */}
           <div className="text-center">
             <div className="mb-2 rounded-lg border border-[#b88f3d33] bg-[#b88f3d1a] px-4 py-3 backdrop-blur-sm md:px-6 md:py-4">
-              <div className="font-body text-xl font-bold text-[#af4a4a] md:text-2xl">
+              <div className="font-body text-xl font-bold text-[#931f36] md:text-2xl">
                 {timeLeft.hours}
               </div>
             </div>
@@ -109,7 +109,7 @@ export default function Counter() {
           {/* Minutes */}
           <div className="text-center">
             <div className="mb-2 rounded-lg border border-[#b88f3d33] bg-[#b88f3d1a] px-4 py-3 backdrop-blur-sm md:px-6 md:py-4">
-              <div className="font-body text-xl font-bold text-[#af4a4a] md:text-2xl">
+              <div className="font-body text-xl font-bold text-[#931f36] md:text-2xl">
                 {timeLeft.minutes}
               </div>
             </div>
@@ -121,7 +121,7 @@ export default function Counter() {
           {/* Seconds */}
           <div className="text-center">
             <div className="mb-2 rounded-lg border border-[#b88f3d33] bg-[#b88f3d1a] px-4 py-3 backdrop-blur-sm md:px-6 md:py-4">
-              <div className="font-body text-xl font-bold text-[#af4a4a] md:text-2xl">
+              <div className="font-body text-xl font-bold text-[#931f36] md:text-2xl">
                 {timeLeft.seconds}
               </div>
             </div>

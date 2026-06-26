@@ -7,7 +7,7 @@ const Form = () => {
         {/* Left Decorative SVG */}
         <svg
           viewBox="0 0 100 100"
-          className="absolute bottom-4 left-4 h-16 w-16 -scale-y-100 text-[#af4a4a] opacity-20"
+          className="absolute bottom-4 left-4 h-16 w-16 -scale-y-100 text-[#931f36] opacity-20"
           fill="none"
           xmlns="http://www.w3.org/2000/svg"
         >
@@ -33,7 +33,7 @@ const Form = () => {
         {/* Right Decorative SVG */}
         <svg
           viewBox="0 0 100 100"
-          className="absolute bottom-4 right-4 h-16 w-16 -scale-x-100 -scale-y-100 text-[#af4a4a] opacity-20"
+          className="absolute bottom-4 right-4 h-16 w-16 -scale-x-100 -scale-y-100 text-[#931f36] opacity-20"
           fill="none"
         >
           <path
@@ -56,23 +56,23 @@ const Form = () => {
         </svg>
 
         {/* Header */}
-        <Mail size={28} className="mx-auto mb-3 text-[#af4a4a] " />
+        <Mail size={28} className="mx-auto mb-3 text-[#931f36] " />
 
-        <h2 className="mb-3 text-center font-calligraphy text-4xl text-[#af4a4a] md:text-5xl">
+        <h2 className="mb-3 text-center font-calligraphy text-5xl text-[#931f36] md:text-5xl">
           Send a Message
         </h2>
 
         {/* Divider */}
         <div className="my-6 flex items-center justify-center gap-3">
-          <div className="h-px w-16 bg-[#af4a4a]/30" />
+          <div className="h-px w-16 bg-[#931f36]/30" />
 
           <Heart
             size={10}
             fill="currentColor"
-            className="text-[#af4a4a]"
+            className="text-[#931f36]"
           />
 
-          <div className="h-px w-16 bg-[#af4a4a]/30" />
+          <div className="h-px w-16 bg-[#931f36]/30" />
         </div>
 
         {/* Form */}
@@ -123,12 +123,12 @@ const Form = () => {
     ].map((event) => (
       <label
         key={event}
-        className="font-body flex cursor-pointer items-center gap-2 rounded-md border border-[#d8d8d8] bg-white px-3 py-2 text-sm text-[#3e3e3e] transition hover:border-[#af4a4a]"
+        className="font-body flex cursor-pointer items-center gap-2 rounded-md border border-[#d8d8d8] bg-white px-3 py-2 text-sm text-[#3e3e3e] transition hover:border-[#931f36]"
       >
         <input
           type="checkbox"
           value={event}
-          className="accent-[#af4a4a]"
+          className="accent-[#931f36]"
         />
         {event}
       </label>
@@ -153,7 +153,7 @@ const Form = () => {
           {/* Submit */}
           <button
             type="submit"
-            className="font-body inline-flex h-10 w-full items-center justify-center gap-2 rounded-md bg-[#af4a4a] px-4 py-2 text-sm font-medium text-white shadow-gold transition-colors hover:bg-[#af4a4a]/90 hover:opacity-90"
+            className="font-body inline-flex h-10 w-full items-center justify-center gap-2 rounded-md bg-[#931f36] px-4 py-2 text-sm font-medium text-white shadow-gold transition-colors hover:bg-[#931f36]/90 hover:opacity-90"
           >
             Send Message
           </button>

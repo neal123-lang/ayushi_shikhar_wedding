@@ -21,7 +21,7 @@ const cormorantGaramond = Cormorant_Garamond({
 });
 
 export const metadata = {
-  title: "Shital & Dev Wedding",
+  title: "Roopa & Aroop Wedding",
 };
 
 export default function RootLayout({ children }) {

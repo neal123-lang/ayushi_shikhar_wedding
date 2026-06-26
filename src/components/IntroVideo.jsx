@@ -11,7 +11,7 @@ const IntroVideo = ({ onComplete }) => {
   // Preload the poster image first so it's ready before anything paints
   useEffect(() => {
     const img = new Image();
-    img.src = "/video/cover_image.png";
+    img.src = "/video/video_cover.png";
     img.onload = () => setPosterReady(true);
     img.onerror = () => setPosterReady(true); // still continue even if poster fails
   }, []);
@@ -42,7 +42,7 @@ const IntroVideo = ({ onComplete }) => {
       style={{
           // Use the poster as the background — seamlessly sits behind the video
         // so when Safari flickers during decode, it sees the same image not a flash
-        backgroundImage: "url('/video/cover_image.png')",
+        backgroundImage: "url('/video/video_cover.png')",
         backgroundSize: "cover",
         backgroundPosition: "center",
         opacity: visible ? 1 : 0,
@@ -61,9 +61,9 @@ const IntroVideo = ({ onComplete }) => {
           transition: "opacity 0.3s ease",
         }}
       >
-        <p className="text-[#af4a4a] font-body italic text-lg uppercase animate-pulse rotate-[5deg] origin-center">
+        {/* <p className="text-[#931f36] font-body italic text-lg uppercase animate-pulse rotate-[5deg] origin-center">
           Tap to begin
-        </p>
+        </p> */}
       </div>
 
       <video
@@ -80,11 +80,11 @@ const IntroVideo = ({ onComplete }) => {
           backfaceVisibility: "hidden",
           WebkitBackfaceVisibility: "hidden",
         }}
-        poster="/video/cover_image.png"
+        poster="/video/video_cover.png"
         muted
         playsInline
         preload="auto" //
-        src="/video/opening_video_2.mp4"
+        src="/video/start_video.mp4"
         onClick={handleClick}
         onEnded={() => {
           setVisible(false);

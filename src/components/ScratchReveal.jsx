@@ -26,9 +26,9 @@ export default function ScratchReveal() {
       canvas.height,
     );
 
-    gradient.addColorStop(0, "#af4a4a");
-    gradient.addColorStop(0.5, "#af4a4a");
-    gradient.addColorStop(1, "#af4a4a");
+    gradient.addColorStop(0, "#931f36");
+    gradient.addColorStop(0.5, "#931f36");
+    gradient.addColorStop(1, "#931f36");
 
     ctx.fillStyle = gradient;
     ctx.fillRect(0, 0, canvas.width, canvas.height);
@@ -98,7 +98,7 @@ export default function ScratchReveal() {
     confetti({
       particleCount: 120,
       spread: 100,
-      colors: ["#af4a4a", "#ffffff"],
+      colors: ["#931f36", "#ffffff"],
     });
 
     // Side cannons
@@ -107,14 +107,14 @@ export default function ScratchReveal() {
         particleCount: 80,
         angle: 60,
         origin: { x: 0 },
-        colors: ["#af4a4a", "#fff"],
+        colors: ["#931f36", "#fff"],
       });
 
       confetti({
         particleCount: 80,
         angle: 120,
         origin: { x: 1 },
-        colors: ["#af4a4a", "#fff"],
+        colors: ["#931f36", "#fff"],
       });
     }, 100);
 
@@ -144,20 +144,20 @@ export default function ScratchReveal() {
       <div className="text-center">
         {/* Heading */}
 
-        <h2 className="font-calligraphy text-4xl md:text-5xl text-[#af4a4a]">
+        <h2 className="font-calligraphy text-5xl md:text-5xl text-[#931f36]">
           Scratch to Reveal
         </h2>
 
         <div className="my-6 flex items-center justify-center gap-3">
-          <div className="h-px w-20 bg-[#af4a4a]/30" />
+          <div className="h-px w-20 bg-[#931f36]/30" />
 
           <Heart
                       size={10}
                       fill="currentColor"
-                      className="text-[#af4a4a]"
+                      className="text-[#931f36]"
                     />
 
-          <div className="h-px w-20 bg-[#af4a4a]/30" />
+          <div className="h-px w-20 bg-[#931f36]/30" />
         </div>
 
         {/* Scratch Card */}
@@ -170,12 +170,12 @@ export default function ScratchReveal() {
 
           <div className="absolute inset-0 bg-[#fff] flex items-center justify-center shadow-lg">
             <div className="text-center">
-              <p className="mb-3 font-calligraphy text-4xl text-[#af4a4a]">
+              <p className="mb-3 font-calligraphy text-4xl text-[#931f36]">
                 You&apos;re Invited
               </p>
 
-              <p className="font-heading text-black text-2xl">December 10, 2026</p>
-                <p className="font-body text-lg text-[#af4a4a] my-2">Wednesday</p>
+              <p className="font-heading text-black text-2xl">9th & 10th December, 2026</p>
+                <p className="font-body text-lg text-[#931f36] my-2">Tuesday & Wednesday</p>
              
             </div>
           </div>

@@ -36,22 +36,22 @@ const Hero = () => {
         </p>
         <h1 className="mt-2 animate-fade-up delay-300">
           <span className="block font-calligraphy text-6xl sm:text-6xl md:text-7xl text-[#931f36] leading-none">
-            Roopa
+            Riya
           </span>
         </h1>
         <p className="mt-1 font-heading text-[#000] text-sm sm:text-base md:text-lg font-semibold leading-relaxed">
-          D/o Mr. B G Shivakumar <br/> Mrs. Lakshmi Shivakumar
+          D/o Mr. B R Singh <br/> Mrs. Anita Singh
         </p>
         <p className="mt-1 font-calligraphy text-5xl sm:text-5xl text-rose-deep italic">
           with
         </p>
         <h1 className="mt-1">
           <span className="block font-calligraphy text-6xl sm:text-6xl md:text-7xl text-[#931f36] leading-none">
-            Anoop
+            Rahul
           </span>
         </h1>
         <p className="mt-1 font-heading text-[#000] text-sm sm:text-base md:text-lg font-semibold leading-relaxed pb-20">
-          S/o Mr. Ashok A Goudar <br/>  Mrs. Jayashree Ashok
+          S/o Mr. Amit A Mehra <br/>  Mrs. Rekha Mehra
         </p>
       </div>
 

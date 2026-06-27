@@ -105,8 +105,8 @@ const page = () => {
           <p className="font-body whitespace-pre-wrap text-lg italic leading-relaxed text-[#000] md:text-lg">
             We are honored to welcome you to the Wedding ceremony of </p>
             <p className="font-body whitespace-pre-wrap text-lg italic leading-relaxed text-[#000] md:text-lg">
-             Roopa
-             & Aroop </p> 
+             Riya
+             & Rahul </p> 
             <p className="font-body whitespace-pre-wrap text-lg italic leading-relaxed text-[#000] md:text-lg">
             As they begin their journey together in faith
             and love, we thank you for being part of this blessed occasion{" "}

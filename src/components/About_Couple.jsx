@@ -1,6 +1,6 @@
 "use client";
 
-import { Heart, PartyPopper } from "lucide-react";
+import { Clock, Heart, HouseHeart, PartyPopper } from "lucide-react";
 import Image from "next/image";
 import { useEffect, useState } from "react";
 
@@ -93,23 +93,31 @@ export default function About_Couple() {
     <section className="relative overflow-hidden bg-[#FFF8F3] px-6 py-16 md:py-20">
       {/* Section Header */}
       <div className="text-center mb-16">
+        <HouseHeart size={28} className="mx-auto mb-3 text-[#931f36] " />
         <h2 className="mb-2 text-center font-calligraphy text-[#931f36] text-5xl text-[#931f36] md:text-5xl">
           Meet the Couple
         </h2>
-        <div className="my-4 flex items-center justify-center gap-3">
-          <span className="h-px w-16 bg-gold-soft" />
-          <span className="text-gold text-lg">❀</span>
-          <span className="h-px w-16 bg-gold-soft" />
+        {/* Divider */}
+        <div className="my-6 flex items-center justify-center gap-3">
+          <div className="h-px w-16 bg-[#931f36]/30" />
+
+          <Heart
+            size={10}
+            fill="currentColor"
+            className="text-[#931f36]"
+          />
+
+          <div className="h-px w-16 bg-[#931f36]/30" />
         </div>
       </div>
 
       {/* Bride */}
-      <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12 mb-16 animate-fade-up">
+      <div className="flex flex-col mt-[-22px] md:flex-row items-center gap-8 md:gap-12 mb-16 animate-fade-up">
         <div className="w-[100%] h-72 sm:w-80 sm:h-80 md:w-[340px] md:h-[340px] shrink-0 rounded-[2.5rem] overflow-hidden shadow">
           <img
-            src="/bride.png"
+            src="/bride_1.jfif"
             alt="Roopa (Bride)"
-            className="w-full h-full object-cover"
+            className="w-full object-cover"
             loading="lazy"
           />
         </div>
@@ -118,10 +126,10 @@ export default function About_Couple() {
             The Bride
           </span>
           <h3 className="font-calligraphy text-5xl text-[#931f36]  mt-1 mb-3">
-            Roopa
+            Riya
           </h3>
           <p className="font-body text-[#3e3e3e] text-md md:text-lg leading-relaxed max-w-xl italic">
-            &quot;Roopa is the creative and adventurous one, always ready for a new
+            &quot;Riya is the creative and adventurous one, always ready for a new
             experience and currently pursuing her master&apos;s in the USA.&quot;
           </p>
         </div>
@@ -131,9 +139,9 @@ export default function About_Couple() {
       <div className="flex flex-col md:flex-row-reverse items-center gap-8 md:gap-12 mb-16 animate-fade-up">
         <div className="w-full h-72 sm:w-80 sm:h-80 md:w-[340px] md:h-[340px] shrink-0 rounded-[2.5rem] overflow-hidden shadow">
           <img
-            src="/groom.png"
+            src="/groom_1.jpg"
             alt="Anoop (Groom)"
-            className="w-full h-full object-cover"
+            className="w-full object-cover"
             loading="lazy"
           />
         </div>
@@ -142,10 +150,10 @@ export default function About_Couple() {
             The Groom
           </span>
           <h3 className="font-calligraphy text-5xl text-[#931f36]  mt-1 mb-3">
-            Anoop
+            Rahul
           </h3>
           <p className="font-body text-[#3e3e3e] text-md md:text-lg leading-relaxed max-w-xl italic">
-            &quot;Anoop is a software engineer, travel enthusiast, and the responsible
+            &quot;Rahul is a software engineer, travel enthusiast, and the responsible
             planner of the duo — always armed with a plan, a backup plan, and a
             spreadsheet to track both!&quot;
           </p>
@@ -153,7 +161,7 @@ export default function About_Couple() {
       </div>
 
       {/* Quote Card */}
-      <div className="mt-20 max-w-2xl mx-auto p-8 bg-sage-soft/30 border border-gold-soft rounded-3xl shadow-soft text-center relative animate-fade-up">
+      <div className="mt-4 max-w-2xl mx-auto p-8 bg-sage-soft/30 border border-gold-soft rounded-3xl shadow-soft text-center relative animate-fade-up">
         <span className="absolute top-2 left-6 text-4xl text-gold-soft/20 font-heading leading-none select-none">
           &quot;
         </span>

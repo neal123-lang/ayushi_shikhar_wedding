@@ -105,10 +105,10 @@ const Footer = () => {
             Awaiting your Gracious Presence
           </p>
           <p className="font-heading text-xl text-[#000] my-1">
-            Mr. Ashok A Goudar
+            Mr. Amit A Mehra
           </p>
           <p className="font-heading text-xl text-[#000] my-1">
-            Mrs. Jayashree Ashok
+            Mrs. Rekha Mehra
           </p>
         </div>
 
@@ -125,10 +125,10 @@ const Footer = () => {
             Awaiting your Gracious Presence
           </p>
           <p className="font-heading text-xl text-[#000] my-1">
-            Mr. Ashok A Goudar
+            Mr. B R Singh
           </p>
           <p className="font-heading text-xl text-[#000] my-1">
-            Mrs. Jayashree Ashok
+            Mrs. Anita Singh
           </p>
         </div>
 

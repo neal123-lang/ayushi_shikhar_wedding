@@ -1,17 +1,65 @@
-"use client"
+"use client";
 
-import { useRef } from "react";
+import { useEffect, useRef, useState } from "react";
+import { Volume2, VolumeX } from "lucide-react";
 
-export default function MusicPlayer() {
-  const audioRef = useRef();
+export default function MusicPlayer({ src = "/music.mp3" }) {
+  const audioRef = useRef(null);
+  const [isMuted, setIsMuted] = useState(false);
+  const [isPlaying, setIsPlaying] = useState(false);
+
+  useEffect(() => {
+    const audio = audioRef.current;
+    if (!audio) return;
+
+    audio.volume = 0.4;
+    audio.loop = true;
+
+    // Autoplay on first user interaction
+    const handleInteraction = () => {
+      audio.play().then(() => setIsPlaying(true)).catch(() => {});
+      window.removeEventListener("click", handleInteraction);
+      window.removeEventListener("touchstart", handleInteraction);
+    };
+
+    window.addEventListener("click", handleInteraction);
+    window.addEventListener("touchstart", handleInteraction);
+
+    return () => {
+      window.removeEventListener("click", handleInteraction);
+      window.removeEventListener("touchstart", handleInteraction);
+    };
+  }, []);
+
+  const toggleMute = (e) => {
+    e.stopPropagation();
+    const audio = audioRef.current;
+    if (!audio) return;
+    audio.muted = !isMuted;
+    setIsMuted(!isMuted);
+  };
 
   return (
-    <button
-      onClick={() => audioRef.current.play()}
-      className="fixed bottom-5 right-5 bg-black text-white p-3 rounded-full"
-    >
-      ▶
-      <audio ref={audioRef} src="/music.mp3" />
-    </button>
+    <>
+      <audio ref={audioRef} src={src} preload="auto" />
+
+      {/* Floating music button */}
+      <button
+        onClick={toggleMute}
+        className="fixed bottom-6 right-6 z-50 w-11 h-11 rounded-full bg-cream/90 border border-[#e75c78] shadow-soft flex items-center justify-center backdrop-blur-sm hover:scale-105 transition-transform"
+        title={isMuted ? "Unmute" : "Mute"}
+      >
+        {isMuted ? (
+          <VolumeX className="h-4 w-4 text-[#931f36]" />
+        ) : (
+          <Volume2 className="h-4 w-4 text-[#931f36]" />
+        )}
+
+        {/* Ripple animation when playing */}
+        {isPlaying && !isMuted && (
+          <span className="absolute inset-0 rounded-full border border-[#e75c78]animate-ping opacity-30" />
+        )}
+      </button>
+    </>
   );
 }

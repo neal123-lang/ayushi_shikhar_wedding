@@ -1,6 +1,8 @@
 import { Passions_Conflict, Cormorant_Garamond, Tenor_Sans } from "next/font/google";
 import "./globals.css";
 import IntroWrapper from "@/components/IntroWrapper";
+import RosePetals from "@/components/RosePetals";
+import MusicPlayer from "@/components/MusicPlayer";
 
 
 const passionsConflict = Passions_Conflict({
@@ -21,7 +23,7 @@ const cormorantGaramond = Cormorant_Garamond({
 });
 
 export const metadata = {
-  title: "Roopa & Aroop Wedding",
+  title: "Riya & Rahul Wedding",
 };
 
 export default function RootLayout({ children }) {
@@ -38,6 +40,8 @@ export default function RootLayout({ children }) {
     >
       <body className="min-h-full flex flex-col">
            <IntroWrapper>
+            <RosePetals />
+            <MusicPlayer src="/audio/intro_audio.mp3" />
         {children}
         </IntroWrapper>
       </body>

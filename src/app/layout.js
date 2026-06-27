@@ -41,7 +41,7 @@ export default function RootLayout({ children }) {
       <body className="min-h-full flex flex-col">
            <IntroWrapper>
             <RosePetals />
-            <MusicPlayer src="/audio/intro_audio.mp3" />
+            <MusicPlayer src="/intro_audio.mp3" />
         {children}
         </IntroWrapper>
       </body>

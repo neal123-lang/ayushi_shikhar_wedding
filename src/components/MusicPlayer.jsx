@@ -9,27 +9,37 @@ export default function MusicPlayer({ src = "/music.mp3" }) {
   const [isPlaying, setIsPlaying] = useState(false);
 
   useEffect(() => {
-    const audio = audioRef.current;
-    if (!audio) return;
+  const audio = audioRef.current;
+  if (!audio) return;
 
-    audio.volume = 0.4;
-    audio.loop = true;
+  audio.volume = 0.4;
+  audio.loop = true;
 
-    // Autoplay on first user interaction
-    const handleInteraction = () => {
-      audio.play().then(() => setIsPlaying(true)).catch(() => {});
-      window.removeEventListener("click", handleInteraction);
-      window.removeEventListener("touchstart", handleInteraction);
-    };
+  const tryPlay = () => {
+    audio.play().then(() => setIsPlaying(true)).catch(() => {});
+  };
 
-    window.addEventListener("click", handleInteraction);
-    window.addEventListener("touchstart", handleInteraction);
+  // Try immediately (works if page was navigated to, not cold load)
+  tryPlay();
 
-    return () => {
-      window.removeEventListener("click", handleInteraction);
-      window.removeEventListener("touchstart", handleInteraction);
-    };
-  }, []);
+  // Fallback: wait for user interaction
+  const handleInteraction = () => {
+    tryPlay();
+    window.removeEventListener("click", handleInteraction);
+    window.removeEventListener("touchstart", handleInteraction);
+    window.removeEventListener("scroll", handleInteraction);
+  };
+
+  window.addEventListener("click", handleInteraction);
+  window.addEventListener("touchstart", handleInteraction);
+  window.addEventListener("scroll", handleInteraction);   // added scroll
+
+  return () => {
+    window.removeEventListener("click", handleInteraction);
+    window.removeEventListener("touchstart", handleInteraction);
+    window.removeEventListener("scroll", handleInteraction);
+  };
+}, []);
 
   const toggleMute = (e) => {
     e.stopPropagation();

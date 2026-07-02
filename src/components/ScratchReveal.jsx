@@ -144,7 +144,7 @@ export default function ScratchReveal() {
       <div className="text-center">
         {/* Heading */}
 
-        <h2 className="font-calligraphy text-5xl md:text-5xl text-[#931f36]">
+        <h2 className="font-calligraphy text-5xl md:text-7xl text-[#931f36]">
           Scratch to Reveal
         </h2>
 
@@ -164,17 +164,17 @@ export default function ScratchReveal() {
 
         <div
           ref={cardRef}
-          className="relative mx-auto h-55 w-full md:w-[400px] overflow-hidden rounded-2xl shadow-[0_0_50px_rgba(201,155,65,.35)]"
+          className="relative mx-auto h-55 w-full md:w-[600px] overflow-hidden rounded-2xl shadow-[0_0_50px_rgba(201,155,65,.35)]"
         >
           {/* Hidden content */}
 
           <div className="absolute inset-0 bg-[#fff] flex items-center justify-center shadow-lg">
             <div className="text-center">
-              <p className="mb-3 font-calligraphy text-4xl text-[#931f36]">
+              <p className="mb-3 font-calligraphy text-4xl text-[#931f36] md:text-5xl">
                 You&apos;re Invited
               </p>
 
-              <p className="font-heading text-black text-2xl">9th & 10th December, 2026</p>
+              <p className="font-heading text-black text-2xl ">9th & 10th December, 2026</p>
                 <p className="font-body text-lg text-[#931f36] my-2">Tuesday & Wednesday</p>
              
             </div>

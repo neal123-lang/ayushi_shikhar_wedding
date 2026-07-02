@@ -25,32 +25,32 @@ const Hero = () => {
           width={400}
           height={500}
           alt=""
-          className="h-full w-[22%] mx-auto object-cover"
+          className="h-full w-[22%] md:w-[25%] mx-auto object-cover"
         />
-        <p className="font-heading italic text-[#931f36] sm:text-lg md:text-xl mt-1">
+        <p className="font-heading italic text-[#931f36] sm:text-lg md:text-2xl mt-1">
           ‖ Shree Ganeshaya Namah ‖
         </p>
-        <p className="mt-2 max-w-[82%] font-heading text-sm sm:text-base md:text-lg text-[#931f36] animate-fade-up delay-200 px-4 mx-auto">
+        <p className="mt-2 max-w-[82%] font-heading text-sm sm:text-base md:text-xl text-[#931f36] animate-fade-up delay-200 px-4 mx-auto">
           We cordially invite you to witness the beginning of our forever and
           celebrate the wedding ceremony of
         </p>
         <h1 className="mt-2 animate-fade-up delay-300">
-          <span className="block font-calligraphy text-6xl sm:text-6xl md:text-7xl text-[#931f36] leading-none">
+          <span className="block font-calligraphy text-6xl sm:text-6xl md:text-8xl text-[#931f36] leading-none">
             Riya
           </span>
         </h1>
-        <p className="mt-1 font-heading text-[#000] text-sm sm:text-base md:text-lg font-semibold leading-relaxed">
+        <p className="mt-1 font-heading text-[#000] text-sm sm:text-base md:text-xl font-semibold leading-relaxed">
           D/o Mr. B R Singh <br/> Mrs. Anita Singh
         </p>
-        <p className="mt-1 font-calligraphy text-5xl sm:text-5xl text-rose-deep italic">
+        <p className="mt-1 font-calligraphy text-5xl sm:text-5xl md:text-6xl text-rose-deep italic">
           with
         </p>
         <h1 className="mt-1">
-          <span className="block font-calligraphy text-6xl sm:text-6xl md:text-7xl text-[#931f36] leading-none">
+          <span className="block font-calligraphy text-6xl sm:text-6xl md:text-8xl text-[#931f36] leading-none">
             Rahul
           </span>
         </h1>
-        <p className="mt-1 font-heading text-[#000] text-sm sm:text-base md:text-lg font-semibold leading-relaxed pb-20">
+        <p className="mt-1 font-heading text-[#000] text-sm sm:text-base md:text-xl font-semibold leading-relaxed pb-20">
           S/o Mr. Amit A Mehra <br/>  Mrs. Rekha Mehra
         </p>
       </div>

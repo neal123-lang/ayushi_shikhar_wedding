@@ -94,7 +94,7 @@ export default function About_Couple() {
       {/* Section Header */}
       <div className="text-center mb-16">
         <HouseHeart size={28} className="mx-auto mb-3 text-[#931f36] " />
-        <h2 className="mb-2 text-center font-calligraphy text-[#931f36] text-5xl text-[#931f36] md:text-5xl">
+        <h2 className="mb-2 text-center font-calligraphy text-[#931f36] text-5xl text-[#931f36] md:text-7xl">
           Meet the Couple
         </h2>
         {/* Divider */}
@@ -122,10 +122,10 @@ export default function About_Couple() {
           />
         </div>
         <div className="text-center md:text-left">
-          <span className="font-heading text-sm text-[#931f36] tracking-wider uppercase">
+          <span className="font-heading text-sm md:text-lg text-[#931f36] tracking-wider uppercase">
             The Bride
           </span>
-          <h3 className="font-calligraphy text-5xl text-[#931f36]  mt-1 mb-3">
+          <h3 className="font-calligraphy text-5xl md:text-7xl text-[#931f36]  mt-1 mb-3">
             Riya
           </h3>
           <p className="font-body text-[#3e3e3e] text-md md:text-lg leading-relaxed max-w-xl italic">
@@ -146,10 +146,10 @@ export default function About_Couple() {
           />
         </div>
         <div className="text-center md:text-right">
-          <span className="font-heading text-sm text-[#931f36] tracking-wider uppercase">
+          <span className="font-heading text-sm md:text-lg text-[#931f36] tracking-wider uppercase">
             The Groom
           </span>
-          <h3 className="font-calligraphy text-5xl text-[#931f36]  mt-1 mb-3">
+          <h3 className="font-calligraphy text-5xl text-[#931f36] mt-1 mb-3 md:text-7xl">
             Rahul
           </h3>
           <p className="font-body text-[#3e3e3e] text-md md:text-lg leading-relaxed max-w-xl italic">
@@ -165,7 +165,7 @@ export default function About_Couple() {
         <span className="absolute top-2 left-6 text-4xl text-gold-soft/20 font-heading leading-none select-none">
           &quot;
         </span>
-        <p className="font-heading text-lg text-[#931f36] leading-relaxed px-2 italic">
+        <p className="font-heading text-lg md:text-2xl text-[#931f36] leading-relaxed px-2 italic">
           She&apos;s all about spontaneity, he&apos;s all about strategy. She follows her
           heart, he trusts his mind. Between her &quot;Let&apos;s do it!&quot; and his &quot;Let&apos;s
           plan it!&quot;, they found their perfect match.

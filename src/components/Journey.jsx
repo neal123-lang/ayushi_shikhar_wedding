@@ -92,10 +92,10 @@ const TimelineItem = ({ icon, side, title, description, card }) => {
           isLeft ? "md:text-right pr-0 md:pr-8" : "pl-0 md:pl-8"
         }`}
       >
-        <h4 className="font-heading text-xl text-[#931f36] mt-1 mb-2">
+        <h4 className="font-heading text-xl md:text-3xl text-[#931f36] mt-1 mb-2">
           {title}
         </h4>
-        <p className="font-body text-sm text-[#3e3e3e] leading-relaxed mb-4">
+        <p className="font-body text-sm md:text-lg text-[#3e3e3e] leading-relaxed mb-4">
           {description}
         </p>
         {card && card}
@@ -131,7 +131,7 @@ const Journey = () => {
     <section className="relative overflow-hidden bg-[#FFF8F3] px-6 pb-16 md:py-20">
       {/* Section Header */}
       <div className="text-center mb-8">
-        <h2 className="mb-1 text-center font-calligraphy text-[#931f36] text-5xl md:text-5xl">
+        <h2 className="mb-1 text-center font-calligraphy text-[#931f36] text-5xl md:text-7xl">
           Our Love Story
         </h2>
         <div className="my-6 flex items-center justify-center gap-3">
@@ -146,7 +146,7 @@ const Journey = () => {
           <div className="h-px w-16 bg-[#931f36]/30" />
         </div>
       </div>
-      <div className="relative border-l-2  md:border-l-0 md:before:absolute md:before:left-1/2 md:before:top-0 md:before:h-full md:before:w-0.5 md:before:-translate-x-1/2 md:before:bg-gold-soft/50 pl-8 md:pl-0 space-y-16">
+      <div className="relative border-l-2 md:border-l-0 md:before:absolute md:before:left-1/2 md:before:top-0 md:before:h-full md:before:w-0.5 md:before:-translate-x-1/2 md:before:bg-gold-soft/50 pl-8 md:pl-0 space-y-16">
         {timelineEvents.map((event) => (
           <TimelineItem key={event.id} {...event} />
         ))}

@@ -62,7 +62,7 @@ export default function Counter() {
       <div className="relative text-center">
         <Clock size={28} className="mx-auto mb-3 text-[#931f36] " />
         {/* Heading */}
-        <h2 className="mb-3 font-calligraphy text-5xl text-[#931f36] md:text-5xl">
+        <h2 className="mb-3 font-calligraphy text-5xl text-[#931f36] md:text-7xl">
           Counting Down to Forever
         </h2>
 
@@ -89,7 +89,7 @@ export default function Counter() {
                 {timeLeft.days}
               </div>
             </div>
-            <p className="font-body text-xs uppercase tracking-wider text-[#3e3e3e] md:text-sm">
+            <p className="font-body text-xs uppercase tracking-wider text-[#3e3e3e] md:text-lg">
               Days
             </p>
           </div>
@@ -101,7 +101,7 @@ export default function Counter() {
                 {timeLeft.hours}
               </div>
             </div>
-            <p className="font-body text-xs uppercase tracking-wider text-[#3e3e3e] md:text-sm">
+            <p className="font-body text-xs uppercase tracking-wider text-[#3e3e3e] md:text-lg">
               Hours
             </p>
           </div>
@@ -113,7 +113,7 @@ export default function Counter() {
                 {timeLeft.minutes}
               </div>
             </div>
-            <p className="font-body text-xs uppercase tracking-wider text-[#3e3e3e] md:text-sm">
+            <p className="font-body text-xs uppercase tracking-wider text-[#3e3e3e] md:text-lg">
               Minutes
             </p>
           </div>
@@ -125,7 +125,7 @@ export default function Counter() {
                 {timeLeft.seconds}
               </div>
             </div>
-            <p className="font-body text-xs uppercase tracking-wider text-[#3e3e3e] md:text-sm">
+            <p className="font-body text-xs uppercase tracking-wider text-[#3e3e3e] md:text-lg">
               Seconds
             </p>
           </div>

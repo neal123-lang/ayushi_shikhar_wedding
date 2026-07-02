@@ -58,7 +58,7 @@ const Form = () => {
         {/* Header */}
         <Mail size={28} className="mx-auto mb-3 text-[#931f36] " />
 
-        <h2 className="mb-3 text-center font-calligraphy text-5xl text-[#931f36] md:text-5xl">
+        <h2 className="mb-3 text-center font-calligraphy text-5xl text-[#931f36] md:text-7xl">
           Send a Message
         </h2>
 
@@ -79,31 +79,31 @@ const Form = () => {
         <form className="mx-auto max-w-md space-y-4">
           {/* Name */}
           <div className="space-y-2">
-            <label className="font-body text-sm font-medium text-[#000]">Your Name</label>
+            <label className="font-body text-sm md:text-xl font-medium text-[#000]">Your Name</label>
 
             <input
               required
               placeholder="Your full name"
-              className="flex mt-2 h-10 w-full rounded-md border border-input border-[#d8d8d8] text-[#3e3e3e] bg-background px-3 py-2 text-base placeholder:text-[#3e3e3e] focus-visible:outline-none  md:text-sm"
+              className="flex mt-2 h-10 md:h-12 w-full rounded-md border border-input border-[#d8d8d8] text-[#3e3e3e] bg-background px-3 py-2 text-base placeholder:text-[#3e3e3e] focus-visible:outline-none  md:text-lg"
             />
           </div>
 
           {/* Email */}
           <div className="space-y-2">
-            <label className="font-body text-sm font-medium text-[#000]">Phone Number</label>
+            <label className="font-body text-sm md:text-xl font-medium text-[#000]">Phone Number</label>
 
             <input
               type="number"
               required
               placeholder="Your phone number"
-              className="flex mt-2 h-10 w-full rounded-md border border-input border-[#d8d8d8] text-[#3e3e3e] bg-background px-3 py-2 text-base placeholder:text-[#3e3e3e] focus-visible:outline-none md:text-sm"
+              className="flex mt-2 h-10 md:h-12 w-full rounded-md border border-input border-[#d8d8d8] text-[#3e3e3e] bg-background px-3 py-2 text-base placeholder:text-[#3e3e3e] focus-visible:outline-none md:text-lg"
             />
           </div>
 
           
           {/* Attendance */}
 <div className="space-y-3">
-  <label className="font-body flex items-center gap-2 text-sm font-medium text-[#000]">
+  <label className="font-body flex items-center gap-2 text-sm md:text-xl font-medium text-[#000]">
     <Users size={14} />
     Events You&apos;ll Attend
   </label>
@@ -123,7 +123,7 @@ const Form = () => {
     ].map((event) => (
       <label
         key={event}
-        className="font-body flex cursor-pointer items-center gap-2 rounded-md border border-[#d8d8d8] bg-white px-3 py-2 text-sm text-[#3e3e3e] transition hover:border-[#931f36]"
+        className="font-body flex cursor-pointer items-center gap-2 rounded-md border border-[#d8d8d8] bg-white px-3 py-2 text-sm md:text-lg text-[#3e3e3e] transition hover:border-[#931f36]"
       >
         <input
           type="checkbox"
@@ -138,7 +138,7 @@ const Form = () => {
 
           {/* Message */}
           <div className="space-y-2">
-            <label className="font-body text-sm font-medium text-[#000]">
+            <label className="font-body text-sm md:text-xl font-medium text-[#000]">
               Your Message
             </label>
 
@@ -146,14 +146,14 @@ const Form = () => {
               rows={3}
               required
               placeholder="Write your wishes..."
-              className="flex mt-2  min-h-[80px] w-full rounded-md border border-input border-[#d8d8d8] bg-background px-3 py-2 text-sm placeholder:text-[#3e3e3e] text-[#3e3e3e] focus-visible:outline-none"
+              className="flex mt-2  min-h-[80px] w-full rounded-md border border-input border-[#d8d8d8] bg-background px-3 py-2 text-sm md:text-lg placeholder:text-[#3e3e3e] text-[#3e3e3e] focus-visible:outline-none"
             />
           </div>
 
           {/* Submit */}
           <button
             type="submit"
-            className="font-body inline-flex h-10 w-full items-center justify-center gap-2 rounded-md bg-[#931f36] px-4 py-2 text-sm font-medium text-white shadow-gold transition-colors hover:bg-[#931f36]/90 hover:opacity-90"
+            className="font-body inline-flex h-10 md:h-12 w-full items-center justify-center gap-2 rounded-md bg-[#931f36] px-4 py-2 text-sm font-medium md:text-xl text-white shadow-gold transition-colors hover:bg-[#931f36]/90 hover:opacity-90"
           >
             Send Message
           </button>

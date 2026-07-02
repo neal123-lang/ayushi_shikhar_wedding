@@ -102,12 +102,12 @@ const page = () => {
           </svg>
 
           {/* Text */}
-          <p className="font-body whitespace-pre-wrap text-lg italic leading-relaxed text-[#000] md:text-lg">
-            We are honored to welcome you to the Wedding ceremony of </p>
-            <p className="font-body whitespace-pre-wrap text-lg italic leading-relaxed text-[#000] md:text-lg">
-             Riya
-             & Rahul </p> 
-            <p className="font-body whitespace-pre-wrap text-lg italic leading-relaxed text-[#000] md:text-lg">
+          <p className="font-body whitespace-pre-wrap text-lg italic leading-relaxed text-[#000] md:text-xl">
+            We are honored to welcome you to the Wedding ceremony of Riya
+             & Rahul </p>
+          
+           
+            <p className="font-body whitespace-pre-wrap text-lg italic leading-relaxed text-[#000] md:text-xl">
             As they begin their journey together in faith
             and love, we thank you for being part of this blessed occasion{" "}
             <span className="text-[#931f36]">❤</span>
@@ -207,7 +207,7 @@ const page = () => {
           className="mx-auto mb-3 text-[#931f36]"
         />
 
-        <h2 className="mb-2 text-center font-calligraphy text-[#931f36] text-5xl md:text-5xl">
+        <h2 className="mb-2 text-center font-calligraphy text-[#931f36] text-5xl md:text-7xl">
           Gifts
         </h2>
 
@@ -222,7 +222,7 @@ const page = () => {
 
         {/* Content */}
         <div className="mx-auto max-w-md text-center">
-          <p className="font-body whitespace-pre-line leading-relaxed text-[#3e3e3e]">
+          <p className="font-body md:text-xl whitespace-pre-line leading-relaxed text-[#3e3e3e]">
             Your love, blessings, and presence are the greatest gifts we could
             ever ask for.
           </p>

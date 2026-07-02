@@ -81,7 +81,7 @@ const Footer = () => {
 
         <Users size={28} className="mx-auto mb-3 text-[#931f36] " />
         {/* Heading */}
-        <h2 className="mb-3 font-calligraphy text-5xl text-[#931f36] md:text-5xl">
+        <h2 className="mb-3 font-calligraphy text-5xl text-[#931f36] md:text-7xl">
           The Families
         </h2>
 
@@ -93,7 +93,7 @@ const Footer = () => {
           <div className="h-px w-16 bg-[#931f36]/30" />
         </div>
         <div className="bg-cream/80 backdrop-blur-sm border border-[#f7b7c4] rounded-2xl p-8 shadow-soft">
-          <p className="font-heading text-sm text-[#931f36] tracking-widest">
+          <p className="font-heading text-sm md:text-xl text-[#931f36] tracking-widest">
             GROOM&apos;S FAMILY
           </p>
           <div className="my-4 flex items-center justify-center gap-2">
@@ -101,19 +101,19 @@ const Footer = () => {
             <span className="text-gold">❀</span>
             <span className="h-px w-8 bg-gold-soft" />
           </div>
-          <p className="font-heading italic text-md text-[#931f36] mb-2">
+          <p className="font-heading italic text-md md:text-xl text-[#931f36] mb-2">
             Awaiting your Gracious Presence
           </p>
-          <p className="font-heading text-xl text-[#000] my-1">
+          <p className="font-heading text-xl md:text-2xl text-[#000] my-1">
             Mr. Amit A Mehra
           </p>
-          <p className="font-heading text-xl text-[#000] my-1">
+          <p className="font-heading text-xl md:text-2xl text-[#000] my-1">
             Mrs. Rekha Mehra
           </p>
         </div>
 
         <div className="bg-cream/80 backdrop-blur-sm border border-[#f7b7c4] rounded-2xl p-8 shadow-soft mt-6">
-          <p className="font-heading text-sm text-[#931f36] tracking-widest">
+          <p className="font-heading text-sm md:text-xl text-[#931f36] tracking-widest">
             BRIDE&apos;S FAMILY
           </p>
           <div className="my-4 flex items-center justify-center gap-2">
@@ -121,13 +121,13 @@ const Footer = () => {
             <span className="text-gold">❀</span>
             <span className="h-px w-8 bg-gold-soft" />
           </div>
-          <p className="font-heading italic text-md text-[#931f36] mb-2">
+          <p className="font-heading italic text-md md:text-xl text-[#931f36] mb-2">
             Awaiting your Gracious Presence
           </p>
-          <p className="font-heading text-xl text-[#000] my-1">
+          <p className="font-heading text-xl md:text-2xl text-[#000] my-1">
             Mr. B R Singh
           </p>
-          <p className="font-heading text-xl text-[#000] my-1">
+          <p className="font-heading text-xl md:text-2xl text-[#000] my-1">
             Mrs. Anita Singh
           </p>
         </div>

@@ -9,51 +9,63 @@ export default function MusicPlayer({ src = "/music.mp3" }) {
   const [isPlaying, setIsPlaying] = useState(false);
 
   useEffect(() => {
-  const audio = audioRef.current;
-  if (!audio) return;
+    const audio = audioRef.current;
+    if (!audio) return;
 
-  audio.volume = 0.4;
-  audio.loop = true;
+    audio.volume = 0.4;
+    audio.loop = true;
 
-  const tryPlay = () => {
-    audio.play().then(() => setIsPlaying(true)).catch(() => {});
-  };
+    const tryPlay = () => {
+      audio
+        .play()
+        .then(() => setIsPlaying(true))
+        .catch((err) => {
+          // Keep this during testing so you can see WHY it fails on mobile
+          console.warn("Audio play blocked:", err.name, err.message);
+        });
+    };
 
-  // Try immediately (works if page was navigated to, not cold load)
-  tryPlay();
-
-  // Fallback: wait for user interaction
-  const handleInteraction = () => {
+    // Try immediately (works on some desktop browsers with prior interaction)
     tryPlay();
-    window.removeEventListener("click", handleInteraction);
-    window.removeEventListener("touchstart", handleInteraction);
-    window.removeEventListener("scroll", handleInteraction);
-  };
 
-  window.addEventListener("click", handleInteraction);
-  window.addEventListener("touchstart", handleInteraction);
-  window.addEventListener("scroll", handleInteraction);   // added scroll
+    const handleInteraction = () => {
+      tryPlay();
+      window.removeEventListener("click", handleInteraction);
+      window.removeEventListener("touchend", handleInteraction);
+      window.removeEventListener("keydown", handleInteraction);
+    };
 
-  return () => {
-    window.removeEventListener("click", handleInteraction);
-    window.removeEventListener("touchstart", handleInteraction);
-    window.removeEventListener("scroll", handleInteraction);
-  };
-}, []);
+    // Only use events that count as real user activation
+    window.addEventListener("click", handleInteraction, { once: true });
+    window.addEventListener("touchend", handleInteraction, { once: true });
+    window.addEventListener("keydown", handleInteraction, { once: true });
+
+    return () => {
+      window.removeEventListener("click", handleInteraction);
+      window.removeEventListener("touchend", handleInteraction);
+      window.removeEventListener("keydown", handleInteraction);
+    };
+  }, []);
 
   const toggleMute = (e) => {
     e.stopPropagation();
     const audio = audioRef.current;
     if (!audio) return;
+
     audio.muted = !isMuted;
     setIsMuted(!isMuted);
+
+    // If audio hasn't started yet (blocked autoplay), this tap is a valid
+    // gesture too — use it to kick off playback
+    if (!isPlaying) {
+      audio.play().then(() => setIsPlaying(true)).catch(() => {});
+    }
   };
 
   return (
     <>
-      <audio ref={audioRef} src={src} preload="auto" />
+      <audio ref={audioRef} src={src} preload="auto" playsInline />
 
-      {/* Floating music button */}
       <button
         onClick={toggleMute}
         className="fixed bottom-6 right-6 z-50 w-11 h-11 rounded-full bg-cream/90 border border-[#e75c78] shadow-soft flex items-center justify-center backdrop-blur-sm hover:scale-105 transition-transform"
@@ -65,9 +77,8 @@ export default function MusicPlayer({ src = "/music.mp3" }) {
           <Volume2 className="h-4 w-4 text-[#931f36]" />
         )}
 
-        {/* Ripple animation when playing */}
         {isPlaying && !isMuted && (
-          <span className="absolute inset-0 rounded-full border border-[#e75c78]animate-ping opacity-30" />
+          <span className="absolute inset-0 rounded-full border border-[#e75c78] animate-ping opacity-30" />
         )}
       </button>
     </>

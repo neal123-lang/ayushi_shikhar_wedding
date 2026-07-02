@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const PETAL_COUNT = 8;
 
@@ -18,8 +18,14 @@ const createPetal = () => ({
 });
 
 export default function RosePetals() {
-  const petals = Array.from({ length: PETAL_COUNT }, createPetal);
+    const [petals, setPetals] = useState([]);
 
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setPetals(Array.from({ length: PETAL_COUNT }, (_, i) => createPetal(i)));
+  }, []);
+
+  
   return (
     <>
       <div className="pointer-events-none fixed inset-0 z-50 overflow-hidden">

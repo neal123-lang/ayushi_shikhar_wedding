@@ -1,9 +1,12 @@
-import { Passions_Conflict, Cormorant_Garamond, Tenor_Sans } from "next/font/google";
+import {
+  Passions_Conflict,
+  Cormorant_Garamond,
+  Tenor_Sans,
+} from "next/font/google";
 import "./globals.css";
 import IntroWrapper from "@/components/IntroWrapper";
 import RosePetals from "@/components/RosePetals";
 import MusicPlayer from "@/components/MusicPlayer";
-
 
 const passionsConflict = Passions_Conflict({
   subsets: ["latin"],
@@ -27,7 +30,6 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }) {
-  
   return (
     <html
       lang="en"
@@ -39,10 +41,10 @@ export default function RootLayout({ children }) {
       `}
     >
       <body className="min-h-full flex flex-col">
-           <IntroWrapper>
-            <RosePetals />
-            <MusicPlayer src="/intro_audio.mp3" />
-        {children}
+        <IntroWrapper>
+          <RosePetals />
+          <MusicPlayer src="/intro_audio.mp3" />
+          {children}
         </IntroWrapper>
       </body>
     </html>

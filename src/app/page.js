@@ -103,13 +103,15 @@ const page = () => {
 
           {/* Text */}
           <p className="font-body whitespace-pre-wrap text-lg italic leading-relaxed text-[#000] md:text-xl">
-            We are honored to welcome you to the Wedding ceremony of Riya
-             & Rahul </p>
-          
-           
-            <p className="font-body whitespace-pre-wrap text-lg italic leading-relaxed text-[#000] md:text-xl">
-            As they begin their journey together in faith
-            and love, we thank you for being part of this blessed occasion{" "}
+            We are honored to welcome you to the Wedding ceremony of{" "}
+          </p>
+          <p className="font-body whitespace-pre-wrap text-lg italic leading-relaxed text-[#000] md:text-xl">
+            Riya & Rahul{" "}
+          </p>
+
+          <p className="font-body whitespace-pre-wrap text-lg italic leading-relaxed text-[#000] md:text-xl">
+            As they begin their journey together in faith and love, we thank you
+            for being part of this blessed occasion{" "}
             <span className="text-[#931f36]">❤</span>
           </p>
 
@@ -196,16 +198,13 @@ const page = () => {
 
       {/* <ProgramTimeline /> */}
 
-     <Venue />
+      <Venue />
 
       <Events />
 
       <section className="relative overflow-hidden px-6 py-16 md:py-20 bg-[#FFF8F3]">
         {/* Header */}
-        <Gift
-          size={28}
-          className="mx-auto mb-3 text-[#931f36]"
-        />
+        <Gift size={28} className="mx-auto mb-3 text-[#931f36]" />
 
         <h2 className="mb-2 text-center font-calligraphy text-[#931f36] text-5xl md:text-7xl">
           Gifts
@@ -232,8 +231,6 @@ const page = () => {
       <Form />
 
       <Footer />
-
-     
     </div>
   );
 };

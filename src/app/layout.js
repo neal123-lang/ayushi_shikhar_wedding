@@ -2,6 +2,7 @@ import {
   Passions_Conflict,
   Cormorant_Garamond,
   Tenor_Sans,
+  Allura,
 } from "next/font/google";
 import "./globals.css";
 import IntroWrapper from "@/components/IntroWrapper";
@@ -25,8 +26,14 @@ const cormorantGaramond = Cormorant_Garamond({
   variable: "--font-cormorant",
 });
 
+const allura = Allura({
+  subsets: ["latin"],
+  weight: ["400"],
+  variable: "--font-allura",
+});
+
 export const metadata = {
-  title: "Riya & Rahul Wedding",
+  title: "Ayshik & Beena Wedding",
 };
 
 export default function RootLayout({ children }) {
@@ -37,6 +44,7 @@ export default function RootLayout({ children }) {
         ${passionsConflict.variable}
         ${tenorSans.variable}
         ${cormorantGaramond.variable}
+        ${allura.variable}
         h-full antialiased
       `}
     >

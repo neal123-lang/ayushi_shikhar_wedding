@@ -26,21 +26,22 @@ const Venue = () => {
         {/* Address */}
         <div className="mb-8 text-center">
           <p className="font-heading italic mb-2 text-2xl md:text-3xl text-[#931f36] font-semibold">
-            The Victorian Palace
+            Kalyan Parishad Playground
           </p>
 
-          <p className="font-body text-[#3e3e3e] md:text-xl">Nangli Rd, Delhi, 110036</p>
+          <p className="font-body text-[#3e3e3e] md:text-xl">Garia, Atabagan, Kolkata - 700084</p>
         </div>
 
         <div className="mx-auto max-w-sm md:max-w-[80%] text-center mt-[-12px]">
         
        <iframe
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3497.1681574559902!2d77.14135617534102!3d28.77424327558756!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d00f4901b8b43%3A0x226b618ee2b9264f!2sThe%20Victorian%20Palace%2C%20Banquet%20Hall%2C%20North%20Delhi!5e0!3m2!1sen!2sin!4v1782461816630!5m2!1sen!2sin"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3687.2641240910757!2d88.377877!3d22.456706800000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0271bcad155555%3A0xdbbf760559b17e38!2sKalyan%20Parishad%20Playground!5e0!3m2!1sen!2sin!4v1793899600222!5m2!1sen!2sin"
         style={{ border: 0 , width: "100%", height: "400px" }}
         allowFullScreen
         loading="lazy"
         referrerPolicy="strict-origin-when-cross-origin"
       />
+     
         </div>
       </section>
   )

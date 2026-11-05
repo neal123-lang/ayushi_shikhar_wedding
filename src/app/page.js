@@ -102,14 +102,14 @@ const page = () => {
           </svg>
 
           {/* Text */}
-          <p className="font-body whitespace-pre-wrap text-lg italic leading-relaxed text-[#000] md:text-xl">
-            We are honored to welcome you to the Wedding ceremony of{" "}
+          <p className="font-script whitespace-pre-wrap text-[24px] leading-relaxed text-[#8c3b4a] md:text-xl">
+            We are honored to welcome you to the Wedding & Reception ceremony of{" "}
           </p>
-          <p className="font-body whitespace-pre-wrap text-lg italic leading-relaxed text-[#000] md:text-xl">
-            Riya & Rahul{" "}
+          <p className="font-script whitespace-pre-wrap text-[24px] leading-relaxed text-[#e25757] md:text-xl">
+            Beena & Ayshik{" "}
           </p>
 
-          <p className="font-body whitespace-pre-wrap text-lg italic leading-relaxed text-[#000] md:text-xl">
+          <p className="font-script whitespace-pre-wrap text-[24px]  leading-relaxed text-[#8c3b4a] md:text-xl">
             As they begin their journey together in faith and love, we thank you
             for being part of this blessed occasion{" "}
             <span className="text-[#931f36]">❤</span>
@@ -190,8 +190,6 @@ const page = () => {
 
       <ScratchReveal />
 
-      <About_Couple />
-
       <Journey />
 
       <Counter />
@@ -228,7 +226,7 @@ const page = () => {
         </div>
       </section>
 
-      <Form />
+      {/* <Form /> */}
 
       <Footer />
     </div>

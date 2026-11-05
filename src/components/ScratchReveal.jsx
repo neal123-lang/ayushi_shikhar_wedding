@@ -174,8 +174,8 @@ export default function ScratchReveal() {
                 You&apos;re Invited
               </p>
 
-              <p className="font-heading text-black text-2xl ">9th & 10th December, 2026</p>
-                <p className="font-body text-lg text-[#931f36] my-2">Tuesday & Wednesday</p>
+              <p className="font-heading text-black text-2xl ">27th November, 2026</p>
+                <p className="font-body text-lg text-[#931f36] my-2">Friday</p>
              
             </div>
           </div>

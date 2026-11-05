@@ -1,199 +1,192 @@
+
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
+import {
+  Heart,
+  ChevronLeft,
+  ChevronRight,
+  Sparkles,
+  Camera,
+} from "lucide-react";
 
-import { Mail, Sparkles, Plane, Heart } from "lucide-react";
-import Image from "next/image";
-
-const timelineEvents = [
-  {
-    id: 1,
-    icon: <Mail className="h-4 w-4 text-gold" />,
-    side: "left",
-    title: "💌 Where It All Began",
-    description:
-      "A simple Facebook message started a story we never saw coming.",
-    card: (
-      <div className="w-full max-w-sm ml-auto bg-neutral-50 rounded-2xl border border-blue-500/20 shadow-soft overflow-hidden text-left">
-        <div className="bg-blue-50/70 px-4 py-3 border-b border-blue-500/10 flex items-center gap-3">
-          <div className="w-8 h-8 rounded-full overflow-hidden border border-blue-400 bg-white">
-            <img
-              src="/assets/11-Cm9yiQRk.png"
-              alt="Anoop avatar"
-              className="w-full h-full object-cover"
-            />
-          </div>
-          <div>
-            <p className="font-heading text-sm font-semibold text-blue-600">
-              Rahul
-            </p>
-            <p className="text-[10px] text-blue-500/80 tracking-wide font-body">
-              Active on Messenger
-            </p>
-          </div>
-        </div>
-        <div className="p-4 space-y-3 text-sm font-body flex flex-col">
-          <div className="self-start max-w-[80%] bg-[#f0f2f5] rounded-2xl rounded-tl-none px-3.5 py-2 text-neutral-800 leading-relaxed">
-            Hello 😊
-          </div>
-          <div className="self-end max-w-[80%] bg-[#0084FF] text-white rounded-2xl rounded-tr-none px-3.5 py-2 text-right shadow-sm leading-relaxed">
-            Hi
-          </div>
-        </div>
-        <div className="px-4 py-2 bg-blue-50/30 text-center text-[12px] text-blue-500 font-heading italic border-t border-blue-500/10">
-          And the conversation turned into a lifetime...
-        </div>
-      </div>
-    ),
-  },
-  {
-    id: 2,
-    icon: <Sparkles className="h-4 w-4 text-gold" />,
-    side: "right",
-    title: "❤️ Building Our Story",
-    description:
-      "Over the next 2.5 years in India, friendship turned into love, and moments turned into memories.",
-  },
-  {
-    id: 3,
-    icon: <Plane className="h-4 w-4 text-gold" />,
-    side: "left",
-    title: "✈️ Across Oceans",
-    description:
-      "When Riya moved to the USA for her Master's, distance became part of our journey for the next 1.5 years, but so did patience, trust, and commitment.",
-  },
-  {
-    id: 4,
-    icon: <Heart className="h-4 w-4 fill-gold text-gold" />,
-    side: "right",
-    title: "💍 Our Forever",
-    description:
-      "Through every high and low, we chose each other. And now, we're ready to begin our forever.",
-  },
+const galleryImages = [
+  { src: "/images/gallery-1.jpeg", alt: "Our journey together" },
+  { src: "/images/gallery-2.jpeg", alt: "A beautiful memory" },
+  { src: "/images/gallery-3.jpeg", alt: "Together forever" },
+  { src: "/images/gallery-4.jpeg", alt: "A special moment" },
+  { src: "/images/gallery-5.jpeg", alt: "Our favourite memory" },
+  { src: "/images/gallery-6.jpeg", alt: "Celebrating love" },
 ];
 
-const TimelineItem = ({ icon, side, title, description, card }) => {
-  const isLeft = side === "left";
-
-  return (
-    <div
-      className={`relative flex flex-col md:flex-row items-start md:justify-between ${
-        !isLeft ? "md:flex-row-reverse" : ""
-      }`}
-    >
-      {/* Icon dot */}
-      <div className="absolute -left-12.5 md:left-1/2 top-1 md:-translate-x-1/2 w-9 h-9 rounded-full bg-white/80 border-2 border-gold-soft flex items-center justify-center shadow-sm z-10">
-        {icon}
-      </div>
-
-      {/* Content */}
-      <div
-        className={`w-full md:w-[45%] animate-fade-up ${
-          isLeft ? "md:text-right pr-0 md:pr-8" : "pl-0 md:pl-8"
-        }`}
-      >
-        <h4 className="font-heading text-xl md:text-3xl text-[#931f36] mt-1 mb-2">
-          {title}
-        </h4>
-        <p className="font-body text-sm md:text-lg text-[#3e3e3e] leading-relaxed mb-4">
-          {description}
-        </p>
-        {card && card}
-      </div>
-
-      {/* Spacer */}
-      <div className="hidden md:block w-[45%]" />
-    </div>
-  );
-};
-
-
-
-  
-
 const Journey = () => {
-    const [active, setActive] = useState(0);
- const images = [
-    "/story_1.jpeg",
-    "/story_2.jpeg",
-    "/story_3.jpeg",
-    "/story_4.jpeg",
-  ];
-  // Auto Slide
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setActive((prev) => (prev + 1) % images.length);
-    }, 4000);
+  const [activeImage, setActiveImage] = useState(0);
 
-    return () => clearInterval(interval);
-  }, [images.length]);
+  const nextImage = () => {
+    setActiveImage((prev) => (prev + 1) % galleryImages.length);
+  };
+
+  const prevImage = () => {
+    setActiveImage(
+      (prev) => (prev - 1 + galleryImages.length) % galleryImages.length
+    );
+  };
+
   return (
-    <section className="relative overflow-hidden bg-[#FFF8F3] px-6 pb-16 md:py-20">
-      {/* Section Header */}
-      <div className="text-center mb-8">
-        <h2 className="mb-1 text-center font-calligraphy text-[#931f36] text-5xl md:text-7xl">
-          Our Love Story
-        </h2>
-        <div className="my-6 flex items-center justify-center gap-3">
-          <div className="h-px w-16 bg-[#931f36]/30" />
+    <section className="relative overflow-hidden bg-[#fff8f3] px-5 py-16 md:px-8 md:py-28">
 
-          <Heart
-            size={10}
-            fill="currentColor"
-            className="text-[#931f36]"
+      {/* Decorative Background */}
+     
+
+      <div className="relative mx-auto max-w-6xl">
+
+        {/* Section Heading */}
+        <div className="text-center mb-14">
+
+          <Sparkles
+            size={23}
+            className="mx-auto mb-5 text-[#b88f3d]"
           />
 
-          <div className="h-px w-16 bg-[#931f36]/30" />
+          <p className="font-body text-xs uppercase tracking-[0.4em] text-[#b88f3d] mb-4">
+            Since 2018
+          </p>
+
+          <h2 className="font-calligraphy text-5xl md:text-7xl text-[#931f36]">
+            Our Journey
+          </h2>
+
+          <div className="my-6 flex items-center justify-center gap-4">
+            <div className="h-px w-16 bg-[#b88f3d]/50" />
+            <Heart size={15} fill="currentColor" className="text-[#931f36]" />
+            <div className="h-px w-16 bg-[#b88f3d]/50" />
+          </div>
+
+          <p className="max-w-xl mx-auto font-body text-sm md:text-base leading-relaxed text-[#66534f]">
+            Different cultures, one neighbourhood, one beautiful story.
+            More than eight years of love, memories and choosing each other
+            through every high and low.
+          </p>
+
         </div>
+
+        {/* Main Image Carousel */}
+        <div className="relative">
+
+          <div className="relative overflow-hidden rounded-2xl border border-[#b88f3d]/50 bg-[#ead9c9] p-2 md:p-3 shadow-[0_25px_70px_rgba(75,35,35,0.14)]">
+
+            <div className="relative aspect-[4/5] sm:aspect-[4/3] md:aspect-[16/8] overflow-hidden rounded-xl">
+
+              {galleryImages.map((image, index) => (
+                <img
+                  key={image.src}
+                  src={image.src}
+                  alt={image.alt}
+                  loading={index === 0 ? "eager" : "lazy"}
+                  className={`absolute inset-0 h-full w-full object-cover transition-all duration-700 ${
+                    activeImage === index
+                      ? "opacity-100 scale-100"
+                      : "opacity-0 scale-105 pointer-events-none"
+                  }`}
+                />
+              ))}
+
+              {/* Image Overlay */}
+              <div className="absolute inset-0 bg-gradient-to-t from-[#260b12]/70 via-transparent to-transparent pointer-events-none" />
+
+              {/* Image Border */}
+              <div className="absolute inset-3 md:inset-6 rounded-lg border border-white/30 pointer-events-none" />
+
+              {/* Caption */}
+              <div className="absolute bottom-8 left-8 md:bottom-12 md:left-12">
+                <p className="font-body text-[10px] md:text-xs uppercase tracking-[0.35em] text-[#f2d59b]">
+                  A Love Story Since 2018
+                </p>
+
+                <h3 className="font-calligraphy text-4xl md:text-7xl text-white mt-3">
+                  Ayshik & Beena
+                </h3>
+              </div>
+
+              {/* Previous */}
+              <button
+                type="button"
+                onClick={prevImage}
+                aria-label="Previous image"
+                className="absolute left-0 top-1/2 -translate-y-1/2 flex h-10 w-10 md:h-12 md:w-12 items-center justify-center rounded-full border border-white/50 bg-black/25 text-white backdrop-blur-md transition hover:bg-[#931f36]"
+              >
+                <ChevronLeft size={24} />
+              </button>
+
+              {/* Next */}
+              <button
+                type="button"
+                onClick={nextImage}
+                aria-label="Next image"
+                className="absolute right-0 top-1/2 -translate-y-1/2 flex h-10 w-10 md:h-12 md:w-12 items-center justify-center rounded-full border border-white/50 bg-black/25 text-white backdrop-blur-md transition hover:bg-[#931f36]"
+              >
+                <ChevronRight size={24} />
+              </button>
+
+              {/* Counter */}
+              <div className="absolute right-7 bottom-7 rounded-full bg-black/30 px-4 py-2 text-xs tracking-widest text-white backdrop-blur-md">
+                {String(activeImage + 1).padStart(2, "0")} /{" "}
+                {String(galleryImages.length).padStart(2, "0")}
+              </div>
+
+            </div>
+          </div>
+
+          {/* Thumbnail Carousel */}
+          {/* <div className="mt-5 flex gap-3 overflow-x-auto pb-3">
+            {galleryImages.map((image, index) => (
+              <button
+                key={image.src}
+                type="button"
+                onClick={() => setActiveImage(index)}
+                aria-label={`View photograph ${index + 1}`}
+                aria-pressed={activeImage === index}
+                className={`relative h-20 w-24 md:h-24 md:w-32 shrink-0 overflow-hidden rounded-xl border-2 transition-all duration-300 ${
+                  activeImage === index
+                    ? "border-[#931f36] opacity-100"
+                    : "border-[#b88f3d]/30 opacity-60 hover:opacity-100"
+                }`}
+              >
+                <img
+                  src={image.src}
+                  alt={image.alt}
+                  loading="lazy"
+                  className="h-full w-full object-cover"
+                />
+              </button>
+            ))}
+          </div> */}
+
+        </div>
+
+        {/* Our Story */}
+        
+
+        {/* Minimal Closing */}
+        {/* <div className="mt-24 text-center">
+
+          <div className="flex justify-center items-center gap-4 mb-5">
+            <div className="h-px w-14 bg-[#b88f3d]/50" />
+            <Heart size={19} fill="currentColor" className="text-[#931f36]" />
+            <div className="h-px w-14 bg-[#b88f3d]/50" />
+          </div>
+
+          <h3 className="font-calligraphy text-4xl md:text-6xl text-[#931f36]">
+            And Now, Forever Begins...
+          </h3>
+
+          <p className="font-body text-xs md:text-sm tracking-wider text-[#8b7770] mt-4">
+            8+ YEARS OF TOGETHERNESS. A LIFETIME TO GO.
+          </p>
+
+        </div> */}
+
       </div>
-      <div className="relative border-l-2 md:border-l-0 md:before:absolute md:before:left-1/2 md:before:top-0 md:before:h-full md:before:w-0.5 md:before:-translate-x-1/2 md:before:bg-gold-soft/50 pl-8 md:pl-0 space-y-16">
-        {timelineEvents.map((event) => (
-          <TimelineItem key={event.id} {...event} />
-        ))}
-      </div>
-
-
-       {/* Slider */}
-   {/* <div className="relative mx-auto h-[250px] w-full max-w-4xl mt-6 overflow-hidden rounded-3xl shadow-2xl md:h-[500px]">
-
-        {/* {images.map((img, i) => (
-         <div
-           key={i}
-            className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${
-              active === i
-               ? "opacity-100 z-10"
-                : "opacity-0 z-0"
-           }`}
-           >
-             <Image
-               src={img}
-               alt={`Wedding ${i + 1}`}
-               fill
-               priority={i === 0}
-               className="object-cover"
-             />
-           </div>
-         ))} */}
-
-         {/* Overlay */}
-         {/* <div className="absolute inset-0 z-20 bg-gradient-to-t from-black/30 via-black/10 to-transparent" /> */}
-
-         {/* Dots */}
-         {/* <div className="absolute bottom-5 left-1/2 z-30 flex -translate-x-1/2 gap-3">
-           {images.map((_, i) => (
-             <button
-               key={i}
-               onClick={() => setActive(i)}
-               aria-label={`Go to slide ${i + 1}`}
-               className={`cursor-pointer rounded-full transition-all duration-300 ${
-                 active === i
-                   ? "h-2 w-8 bg-[#931f36]"
-                   : "h-2 w-2 bg-white/50"
-               }`}
-             />
-           ))}
-         </div> 
-       </div> */}
     </section>
   );
 };

@@ -3,7 +3,7 @@ import React from "react";
 
 const Footer = () => {
   return (
-    <section className="relative overflow-hidden px-6 py-16 md:py-20 bg-[#FFF8F3]">
+    <section className="relative overflow-hidden px-6 py-16 md:py-20 bg-[#fdf0e8]">
       <div className="mx-auto max-w-lg text-center">
         {/* Top Decorative SVG */}
         <svg
@@ -105,10 +105,10 @@ const Footer = () => {
             Awaiting your Gracious Presence
           </p>
           <p className="font-heading text-xl md:text-2xl text-[#000] my-1">
-            Mr. Amit A Mehra
+            Mr. Chandan Bhuniya
           </p>
           <p className="font-heading text-xl md:text-2xl text-[#000] my-1">
-            Mrs. Rekha Mehra
+            Mrs. Chaitali Bhuniya
           </p>
         </div>
 
@@ -125,10 +125,10 @@ const Footer = () => {
             Awaiting your Gracious Presence
           </p>
           <p className="font-heading text-xl md:text-2xl text-[#000] my-1">
-            Mr. B R Singh
+            Mr. Deb Kumar Shrestha
           </p>
           <p className="font-heading text-xl md:text-2xl text-[#000] my-1">
-            Mrs. Anita Singh
+            Mrs. Jharna Shrestha
           </p>
         </div>
 

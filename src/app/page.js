@@ -103,11 +103,11 @@ const page = () => {
 
           {/* Text */}
           <p className="font-script whitespace-pre-wrap text-[24px] leading-relaxed text-[#8c3b4a] md:text-xl">
-            We are honored to welcome you to the Wedding & Reception ceremony of{" "}
-          </p>
-          <p className="font-script whitespace-pre-wrap text-[24px] leading-relaxed text-[#e25757] md:text-xl">
+            We are honored to welcome you to the Wedding & Reception celebration on 27 Nov, 2026 of  <span className="font-script whitespace-pre-wrap text-[24px] leading-relaxed text-[#e25757] md:text-xl">
             Beena & Ayshik{" "}
+          </span>
           </p>
+          
 
           <p className="font-script whitespace-pre-wrap text-[24px]  leading-relaxed text-[#8c3b4a] md:text-xl">
             As they begin their journey together in faith and love, we thank you

@@ -79,58 +79,8 @@ const Footer = () => {
 
         {/* Main Text */}
 
-        <Users size={28} className="mx-auto mb-3 text-[#931f36] " />
-        {/* Heading */}
-        <h2 className="mb-3 font-calligraphy text-5xl text-[#931f36] md:text-7xl">
-          The Families
-        </h2>
-
-        {/* Divider */}
-        <div className="my-6 flex items-center justify-center gap-3">
-          <div className="h-px w-16 bg-[#931f36]/30" />
-
-          <Heart size={10} fill="currentColor" className="text-[#931f36]" />
-          <div className="h-px w-16 bg-[#931f36]/30" />
-        </div>
-        <div className="bg-cream/80 backdrop-blur-sm border border-[#f7b7c4] rounded-2xl p-8 shadow-soft">
-          <p className="font-heading text-sm md:text-xl text-[#931f36] tracking-widest">
-            GROOM&apos;S FAMILY
-          </p>
-          <div className="my-4 flex items-center justify-center gap-2">
-            <span className="h-px w-8 bg-gold-soft" />
-            <span className="text-gold">❀</span>
-            <span className="h-px w-8 bg-gold-soft" />
-          </div>
-          <p className="font-heading italic text-md md:text-xl text-[#931f36] mb-2">
-            Awaiting your Gracious Presence
-          </p>
-          <p className="font-heading text-xl md:text-2xl text-[#000] my-1">
-            Mr. Chandan Bhuniya
-          </p>
-          <p className="font-heading text-xl md:text-2xl text-[#000] my-1">
-            Mrs. Chaitali Bhuniya
-          </p>
-        </div>
-
-        <div className="bg-cream/80 backdrop-blur-sm border border-[#f7b7c4] rounded-2xl p-8 shadow-soft mt-6">
-          <p className="font-heading text-sm md:text-xl text-[#931f36] tracking-widest">
-            BRIDE&apos;S FAMILY
-          </p>
-          <div className="my-4 flex items-center justify-center gap-2">
-            <span className="h-px w-8 bg-gold-soft" />
-            <span className="text-gold">❀</span>
-            <span className="h-px w-8 bg-gold-soft" />
-          </div>
-          <p className="font-heading italic text-md md:text-xl text-[#931f36] mb-2">
-            Awaiting your Gracious Presence
-          </p>
-          <p className="font-heading text-xl md:text-2xl text-[#000] my-1">
-            Mr. Deb Kumar Shrestha
-          </p>
-          <p className="font-heading text-xl md:text-2xl text-[#000] my-1">
-            Mrs. Jharna Shrestha
-          </p>
-        </div>
+        <p className="mb-4 font-calligraphy text-4xl leading-relaxed text-[#e25757] md:text-4xl">We can&apos;t wait to celebrate with you!</p>
+       <p className="font-calligraphy text-5xl text-[#646464]">Bhuniya&apos;s & Shrestha&apos;s</p>
 
         {/* Bottom Decorative SVG */}
         <svg

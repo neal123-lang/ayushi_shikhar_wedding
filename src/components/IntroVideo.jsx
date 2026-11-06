@@ -27,7 +27,7 @@ const IntroVideo = ({ onComplete }) => {
 
   return (
     <div
-      className="fixed inset-0 z-50"
+      className="fixed inset-0 z-99999 bg-white"
       style={{
         // backgroundImage: "url('/video/video_cover.png')",
         backgroundSize: "cover",

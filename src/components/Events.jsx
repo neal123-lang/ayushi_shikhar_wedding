@@ -54,7 +54,7 @@ const Events = () => {
           </p>
 
           <p className="font-body text-[#931f36] text-sm md:text-lg mt-2 font-semibold">
-            8:00 PM onwards
+            3:00 PM onwards
           </p>
           <video
             className="mx-auto h-auto w-full block object-contain rounded-lg mt-6"

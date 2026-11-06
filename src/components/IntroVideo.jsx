@@ -29,7 +29,7 @@ const IntroVideo = ({ onComplete }) => {
     <div
       className="fixed inset-0 z-50"
       style={{
-        backgroundImage: "url('/video/video_cover.png')",
+        // backgroundImage: "url('/video/video_cover.png')",
         backgroundSize: "cover",
         backgroundPosition: "center",
         opacity: visible ? 1 : 0,
@@ -50,7 +50,7 @@ const IntroVideo = ({ onComplete }) => {
           backfaceVisibility: "hidden",
           WebkitBackfaceVisibility: "hidden",
         }}
-        poster="/video/video_cover.png"
+        // poster="/video/video_cover.png"
         muted
         playsInline
         preload="auto"
@@ -58,7 +58,7 @@ const IntroVideo = ({ onComplete }) => {
         onClick={handleClick}
         onEnded={() => {
           setVisible(false);
-          setTimeout(onComplete, 500);
+          setTimeout(onComplete, 100);
         }}
         onError={() => onComplete()}
       />

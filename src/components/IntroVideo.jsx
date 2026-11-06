@@ -54,7 +54,7 @@ const IntroVideo = ({ onComplete }) => {
         muted
         playsInline
         preload="auto"
-        src="/video/start_video.mp4"
+        src="/video/ayshikbeenascroll.mp4"
         onClick={handleClick}
         onEnded={() => {
           setVisible(false);

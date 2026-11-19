@@ -173,7 +173,7 @@ const Events = () => {
           </p>
 
           <p className="font-body text-[#3e3e3e] text-sm md:text-base mt-5">
-            Kalyan Parishad Playground, Kolkata - 700084
+            Usha Pally Milan Sangha Club, Kolkata - 700084
           </p>
 
           <p className="font-body text-[#931f36] text-sm md:text-lg mt-2 font-semibold">

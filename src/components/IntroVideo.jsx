@@ -164,7 +164,7 @@ const IntroVideo = ({ onComplete }) => {
         <button
           type="button"
           onClick={finishIntro}
-          className="absolute bottom-8 right-6 z-20 rounded-full border border-white/40 bg-black/40 px-5 py-2 font-body text-xs tracking-widest text-white backdrop-blur-md transition hover:bg-black/70"
+          className="absolute bottom-12 right-6 z-20 rounded-full border border-white/40 bg-black/40 px-5 py-2 font-body text-xs tracking-widest text-white backdrop-blur-md transition hover:bg-black/70"
         >
           SKIP INTRO
         </button>

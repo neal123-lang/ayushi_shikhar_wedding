@@ -26,22 +26,22 @@ const Venue = () => {
         {/* Address */}
         <div className="mb-8 text-center">
           <p className="font-heading italic mb-2 text-2xl md:text-3xl text-[#931f36] font-semibold">
-            Kalyan Parishad Playground
+            Usha Pally Milan Sangha
           </p>
 
-          <p className="font-body text-[#3e3e3e] md:text-xl">Garia, Atabagan, Kolkata - 700084</p>
+          <p className="font-body text-[#3e3e3e] md:text-xl">Garia, Sarada Park, Kamdahari, Kol - 700084</p>
         </div>
 
         <div className="mx-auto max-w-sm md:max-w-[80%] text-center mt-[-12px]">
         
-       <iframe
+       {/* <iframe
         src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3687.2641240910757!2d88.377877!3d22.456706800000003!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0271bcad155555%3A0xdbbf760559b17e38!2sKalyan%20Parishad%20Playground!5e0!3m2!1sen!2sin!4v1793899600222!5m2!1sen!2sin"
         style={{ border: 0 , width: "100%", height: "400px" }}
-        allowFullScreen
+       
+      /> */}
+     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3687.233262340327!2d88.3743983!3d22.457867!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0271a5249f1d81%3A0x8c62f5406f84bc47!2sUsha%20Pally%20Milon%20Sangha%20Club!5e0!3m2!1sen!2sin!4v1795067371153!5m2!1sen!2sin" style={{ border: 0 , width: "100%", height: "400px" }} allowFullScreen
         loading="lazy"
-        referrerPolicy="strict-origin-when-cross-origin"
-      />
-     
+        referrerPolicy="strict-origin-when-cross-origin"></iframe>
         </div>
       </section>
   )

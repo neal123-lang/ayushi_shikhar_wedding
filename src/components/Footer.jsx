@@ -1,160 +1,101 @@
-import { Clock, Heart, Users } from "lucide-react";
+
 import React from "react";
+import { Heart, Sparkles } from "lucide-react";
 
 const Footer = () => {
   return (
-    <section className="relative overflow-hidden px-6 py-16 md:py-20 bg-[#fdf0e8]">
-      <div className="mx-auto max-w-lg text-center">
-        {/* Top Decorative SVG */}
-        <svg
-          viewBox="0 0 400 40"
-          className="mb-8 w-full text-[#931f36]"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <path
-            d="M0 20 Q50 5 100 20 Q150 35 200 20 Q250 5 300 20 Q350 35 400 20"
-            stroke="currentColor"
-            strokeWidth="1"
-            opacity="0.3"
-          />
+    <footer className="relative overflow-hidden bg-[#4B1022] px-5 py-20 md:py-28">
+      {/* Background Decorations */}
+      <div className="pointer-events-none absolute -left-24 -top-24 h-72 w-72 rounded-full bg-[#C5A15C]/10 blur-3xl" />
+      <div className="pointer-events-none absolute -bottom-24 -right-24 h-80 w-80 rounded-full bg-[#C5A15C]/10 blur-3xl" />
 
-          <path
-            d="M0 20 Q50 10 100 20 Q150 30 200 20 Q250 10 300 20 Q350 30 400 20"
-            stroke="currentColor"
-            strokeWidth="0.5"
-            opacity="0.2"
-          />
+      {/* Subtle Background Pattern */}
+      <div
+        className="pointer-events-none absolute inset-0 opacity-[0.06]"
+        style={{
+          backgroundImage:
+            "radial-gradient(#D8B66A 0.7px, transparent 0.7px)",
+          backgroundSize: "18px 18px",
+        }}
+      />
 
-          <circle
-            cx="50"
-            cy="27.979959892832436"
-            r="2"
-            fill="currentColor"
-            opacity="0.25"
-          />
-          <circle
-            cx="100"
-            cy="21.12896006447894"
-            r="2"
-            fill="currentColor"
-            opacity="0.25"
-          />
-          <circle
-            cx="150"
-            cy="12.179759058679224"
-            r="2"
-            fill="currentColor"
-            opacity="0.25"
-          />
-          <circle
-            cx="200"
-            cy="17.764676014408593"
-            r="2"
-            fill="currentColor"
-            opacity="0.25"
-          />
-          <circle
-            cx="250"
-            cy="27.50399981419791"
-            r="2"
-            fill="currentColor"
-            opacity="0.25"
-          />
-          <circle
-            cx="300"
-            cy="23.296947881934052"
-            r="2"
-            fill="currentColor"
-            opacity="0.25"
-          />
-          <circle
-            cx="350"
-            cy="12.96243392022664"
-            r="2"
-            fill="currentColor"
-            opacity="0.25"
-          />
-        </svg>
+      <div className="relative mx-auto max-w-4xl">
+        {/* Ornamental Frame */}
+        <div className="relative border border-[#C5A15C]/50 p-3 md:p-5">
+          <div className="border border-[#C5A15C]/25 px-5 py-14 text-center md:px-16 md:py-20">
 
-        {/* Main Text */}
+            {/* Top Ornament */}
+            <div className="mb-9 flex items-center justify-center gap-4">
+              <span className="h-px w-12 bg-[#C5A15C]/60 md:w-24" />
+              <Sparkles
+                size={18}
+                strokeWidth={1}
+                className="text-[#D8B66A]"
+              />
+              <span className="h-px w-12 bg-[#C5A15C]/60 md:w-24" />
+            </div>
 
-        <p className="mb-4 font-calligraphy text-4xl leading-relaxed text-[#e25757] md:text-4xl">We can&apos;t wait to celebrate with you!</p>
-       <p className="font-calligraphy text-5xl text-[#646464]">Singh&apos;s</p>
+            {/* Eyebrow */}
+            <p className="mb-5 text-[9px] font-semibold uppercase tracking-[0.45em] text-[#D8B66A] md:text-[10px]">
+              With Love & Gratitude
+            </p>
 
-        {/* Bottom Decorative SVG */}
-        <svg
-          viewBox="0 0 400 40"
-          className="mt-8 w-full rotate-180 text-[#931f36]"
-          fill="none"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <path
-            d="M0 20 Q50 5 100 20 Q150 35 200 20 Q250 5 300 20 Q350 35 400 20"
-            stroke="currentColor"
-            strokeWidth="1"
-            opacity="0.3"
-          />
+            {/* Main Message */}
+            <h2 className="mx-auto max-w-2xl font-calligraphy text-4xl leading-relaxed text-[#FFF8ED] md:text-6xl">
+              We can&apos;t wait to celebrate with you!
+            </h2>
 
-          <path
-            d="M0 20 Q50 10 100 20 Q150 30 200 20 Q250 10 300 20 Q350 30 400 20"
-            stroke="currentColor"
-            strokeWidth="0.5"
-            opacity="0.2"
-          />
+            {/* Decorative Divider */}
+            <div className="my-9 flex items-center justify-center gap-3">
+              <span className="h-px w-10 bg-[#C5A15C]/50 md:w-16" />
+              <Heart
+                size={15}
+                fill="#C5A15C"
+                strokeWidth={1}
+                className="text-[#C5A15C]"
+              />
+              <span className="h-px w-10 bg-[#C5A15C]/50 md:w-16" />
+            </div>
 
-          <circle
-            cx="50"
-            cy="27.979959892832436"
-            r="2"
-            fill="currentColor"
-            opacity="0.25"
-          />
-          <circle
-            cx="100"
-            cy="21.12896006447894"
-            r="2"
-            fill="currentColor"
-            opacity="0.25"
-          />
-          <circle
-            cx="150"
-            cy="12.179759058679224"
-            r="2"
-            fill="currentColor"
-            opacity="0.25"
-          />
-          <circle
-            cx="200"
-            cy="17.764676014408593"
-            r="2"
-            fill="currentColor"
-            opacity="0.25"
-          />
-          <circle
-            cx="250"
-            cy="27.50399981419791"
-            r="2"
-            fill="currentColor"
-            opacity="0.25"
-          />
-          <circle
-            cx="300"
-            cy="23.296947881934052"
-            r="2"
-            fill="currentColor"
-            opacity="0.25"
-          />
-          <circle
-            cx="350"
-            cy="12.96243392022664"
-            r="2"
-            fill="currentColor"
-            opacity="0.25"
-          />
-        </svg>
+            {/* Family Name */}
+            <p className="font-calligraphy text-5xl tracking-wide text-[#D8B66A] md:text-7xl">
+              Singh&apos;s
+            </p>
+
+            {/* Bottom Ornament */}
+            <div className="mt-10 flex items-center justify-center gap-3">
+              <span className="h-px w-8 bg-[#C5A15C]/40 md:w-14" />
+              <span className="h-2 w-2 rotate-45 border border-[#D8B66A]" />
+              <span className="h-px w-8 bg-[#C5A15C]/40 md:w-14" />
+            </div>
+
+            {/* Closing Note */}
+            <p className="mt-8 text-[9px] uppercase tracking-[0.35em] text-[#FFF8ED]/55 md:text-[10px]">
+              A Celebration of Love, Family & Forever
+            </p>
+          </div>
+
+          {/* Corner Ornaments */}
+          <span className="absolute left-1 top-1 h-7 w-7 border-l border-t border-[#D8B66A] md:left-2 md:top-2" />
+          <span className="absolute right-1 top-1 h-7 w-7 border-r border-t border-[#D8B66A] md:right-2 md:top-2" />
+          <span className="absolute bottom-1 left-1 h-7 w-7 border-b border-l border-[#D8B66A] md:bottom-2 md:left-2" />
+          <span className="absolute bottom-1 right-1 h-7 w-7 border-b border-r border-[#D8B66A] md:bottom-2 md:right-2" />
+        </div>
+
+        {/* Footer Signature */}
+        <div className="mt-9 text-center">
+          <p className="text-[9px] uppercase tracking-[0.3em] text-[#D8B66A]/70">
+            Made with
+            <Heart
+              size={10}
+              fill="#C5A15C"
+              className="mx-1 inline-block text-[#C5A15C]"
+            />
+            for a beautiful beginning
+          </p>
+        </div>
       </div>
-    </section>
+    </footer>
   );
 };
 

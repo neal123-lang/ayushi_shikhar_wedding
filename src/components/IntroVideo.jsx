@@ -49,31 +49,34 @@ const IntroVideo = ({ onComplete }) => {
 
   // Start playback from an actual user interaction
   const handleStart = async () => {
-    const video = videoRef.current;
+  const video = videoRef.current;
 
-    if (!video || completedRef.current || loading) return;
+  if (!video || completedRef.current || loading) return;
 
-    setLoading(true);
-    setError(false);
+  setLoading(true);
+  setError(false);
 
-    try {
-      video.muted = true;
-      video.playsInline = true;
+  try {
+    video.pause();
+    video.currentTime = 0;
+    video.muted = false;
+    video.defaultMuted = false;
+    video.volume = 1;
+    video.playsInline = true;
 
-      const playPromise = video.play();
+    await video.play();
 
-      await playPromise;
+    setStarted(true);
+    setLoading(false);
 
-      setStarted(true);
-      setLoading(false);
-    } catch (err) {
-      console.error("Intro playback error:", err);
+  } catch (err) {
+    console.error("Intro playback error:", err);
 
-      setStarted(false);
-      setLoading(false);
-      setError(true);
-    }
-  };
+    setStarted(false);
+    setLoading(false);
+    setError(true);
+  }
+};
 
   // Handle video playback errors
   const handleVideoError = () => {
@@ -101,23 +104,24 @@ const IntroVideo = ({ onComplete }) => {
     >
       {/* Background Video */}
       <video
-        ref={videoRef}
-        className="absolute inset-0 h-full w-full object-cover"
-        style={{
-          display: "block",
-          backgroundColor: "#000",
-          objectFit: "cover",
-        }}
-        src="/video/Ayushi & Shikhar_Opening video.mp4"
-        preload="auto"
-        autoPlay={false}
-        muted
-        playsInline
-        controls={false}
-        disablePictureInPicture
-        onEnded={finishIntro}
-        onError={handleVideoError}
-      />
+  ref={videoRef}
+  className="absolute inset-0 h-full w-full object-cover"
+  style={{
+    display: "block",
+    backgroundColor: "#000",
+    objectFit: "cover",
+  }}
+  src="/video/Ayushi & Shikhar_Opening video.mp4"
+  preload="auto"
+  autoPlay={false}
+  muted={false}
+  volume={1}
+  playsInline
+  controls={false}
+  disablePictureInPicture
+  onEnded={finishIntro}
+  onError={handleVideoError}
+/>
 
       {/* Initial Play Screen */}
       {!started && visible && (

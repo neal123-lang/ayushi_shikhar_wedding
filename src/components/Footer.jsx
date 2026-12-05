@@ -80,7 +80,7 @@ const Footer = () => {
         {/* Main Text */}
 
         <p className="mb-4 font-calligraphy text-4xl leading-relaxed text-[#e25757] md:text-4xl">We can&apos;t wait to celebrate with you!</p>
-       <p className="font-calligraphy text-5xl text-[#646464]">Bhuniya&apos;s & Shrestha&apos;s</p>
+       <p className="font-calligraphy text-5xl text-[#646464]">Singh&apos;s</p>
 
         {/* Bottom Decorative SVG */}
         <svg

@@ -33,7 +33,7 @@ const allura = Allura({
 });
 
 export const metadata = {
-  title: "Ayshik & Beena Wedding",
+  title: "Ayushi & Shikhar Wedding",
 };
 
 export default function RootLayout({ children }) {
@@ -51,7 +51,7 @@ export default function RootLayout({ children }) {
       <body className="min-h-full flex flex-col">
         <IntroWrapper>
           <RosePetals />
-          <MusicPlayer src="/intro_audio.mp3" />
+          <MusicPlayer src="/intro_audio.mpeg" />
           {children}
         </IntroWrapper>
       </body>

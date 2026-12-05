@@ -5,7 +5,7 @@ import { useEffect, useState } from "react";
 
 export default function Counter() {
   // Set Wedding Date
-  const weddingDate = new Date("2026-11-27T00:00:00").getTime();
+  const weddingDate = new Date("2027-01-29T00:00:00").getTime();
 
   const [timeLeft, setTimeLeft] = useState({
     days: "00",

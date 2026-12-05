@@ -11,12 +11,12 @@ import {
 } from "lucide-react";
 
 const galleryImages = [
-  { src: "/images/gallery-1.jpeg", alt: "Our journey together" },
-  { src: "/images/gallery-2.jpeg", alt: "A beautiful memory" },
-  { src: "/images/gallery-3.jpeg", alt: "Together forever" },
-  { src: "/images/gallery-4.jpeg", alt: "A special moment" },
-  { src: "/images/gallery-5.jpeg", alt: "Our favourite memory" },
-  { src: "/images/gallery-6.jpeg", alt: "Celebrating love" },
+  // { src: "/images/gallery-1.jpeg", alt: "Our journey together" },
+  // { src: "/images/gallery-2.jpeg", alt: "A beautiful memory" },
+  // { src: "/images/gallery-3.jpeg", alt: "Together forever" },
+  // { src: "/images/gallery-4.jpeg", alt: "A special moment" },
+  // { src: "/images/gallery-5.jpeg", alt: "Our favourite memory" },
+  // { src: "/images/gallery-6.jpeg", alt: "Celebrating love" },
 ];
 
 const Journey = () => {
@@ -49,7 +49,7 @@ const Journey = () => {
           />
 
           <p className="font-body text-xs uppercase tracking-[0.4em] text-[#b88f3d] mb-4">
-            Since 2018
+            Since 2024
           </p>
 
           <h2 className="font-calligraphy text-5xl md:text-7xl text-[#931f36]">
@@ -64,7 +64,7 @@ const Journey = () => {
 
           <p className="max-w-xl mx-auto font-body text-sm md:text-base leading-relaxed text-[#66534f]">
             Different cultures, one neighbourhood, one beautiful story.
-            More than eight years of love, memories and choosing each other
+            More than two years of love, memories and choosing each other
             through every high and low.
           </p>
 
@@ -100,11 +100,11 @@ const Journey = () => {
               {/* Caption */}
               <div className="absolute bottom-8 left-8 md:bottom-12 md:left-12">
                 <p className="font-body text-[10px] md:text-xs uppercase tracking-[0.35em] text-[#f2d59b]">
-                  A Love Story Since 2018
+                  A Love Story Since 2024
                 </p>
 
                 <h3 className="font-calligraphy text-4xl md:text-7xl text-white mt-3">
-                  Ayshik & Beena
+                  Ayushi & Shikhar
                 </h3>
               </div>
 

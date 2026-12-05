@@ -26,10 +26,10 @@ const Venue = () => {
         {/* Address */}
         <div className="mb-8 text-center">
           <p className="font-heading italic mb-2 text-2xl md:text-3xl text-[#931f36] font-semibold">
-            Usha Pally Milan Sangha
+             Chokar Dhani, Raipur, India
           </p>
 
-          <p className="font-body text-[#3e3e3e] md:text-xl">Garia, Sarada Park, Kamdahari, Kol - 700084</p>
+          <p className="font-body text-[#3e3e3e] md:text-xl">Kh No. 48/2, Near Agrasen Dham, Fundahar, Raipur, Chhattisgarh 492001</p>
         </div>
 
         <div className="mx-auto max-w-sm md:max-w-[80%] text-center mt-[-12px]">
@@ -39,9 +39,11 @@ const Venue = () => {
         style={{ border: 0 , width: "100%", height: "400px" }}
        
       /> */}
-     <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3687.233262340327!2d88.3743983!3d22.457867!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0271a5249f1d81%3A0x8c62f5406f84bc47!2sUsha%20Pally%20Milon%20Sangha%20Club!5e0!3m2!1sen!2sin!4v1795067371153!5m2!1sen!2sin" style={{ border: 0 , width: "100%", height: "400px" }} allowFullScreen
+     {/* <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3687.233262340327!2d88.3743983!3d22.457867!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0271a5249f1d81%3A0x8c62f5406f84bc47!2sUsha%20Pally%20Milon%20Sangha%20Club!5e0!3m2!1sen!2sin!4v1795067371153!5m2!1sen!2sin" style={{ border: 0 , width: "100%", height: "400px" }} allowFullScreen
         loading="lazy"
-        referrerPolicy="strict-origin-when-cross-origin"></iframe>
+        referrerPolicy="strict-origin-when-cross-origin"></iframe> */}
+
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3719.1202595446557!2d81.6928430750864!3d21.22707928047209!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a28c3ce540a2d81%3A0xf7d4044a5ced8c7a!2sChokar%20Dhani%2C%20Raipur!5e0!3m2!1sen!2sin!4v1796315789220!5m2!1sen!2sin" style={{ border: 0 , width: "100%", height: "400px" }} allowFullScreen loading="lazy" referrerPolicy="strict-origin-when-cross-origin"></iframe>
         </div>
       </section>
   )

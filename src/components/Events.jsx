@@ -25,12 +25,12 @@ const Events = () => {
 
       {/* Events */}
       <div className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
-        {/* 24 November - Mehendi & Sangeet */}
+        {/* 24 January - Mehendi & Sangeet */}
         <div className="text-center rounded-xl border border-[#b88f3d]/30 bg-[#b88f3d]/5 px-5 py-8 md:px-8">
           <Music2 size={30} className="mx-auto mb-4 text-[#931f36]" />
 
           <p className="font-body text-xs uppercase tracking-[0.25em] text-[#b88f3d] mb-3">
-            24 November 2026
+            28 January 2026
           </p>
 
           <h3 className="font-heading italic text-2xl md:text-4xl font-semibold text-[#931f36]">
@@ -50,7 +50,7 @@ const Events = () => {
           </p>
 
           <p className="font-body text-[#3e3e3e] text-sm md:text-base mt-5">
-            Shrestha&apos;s Residence
+            Chokar Dhani, Raipur, India
           </p>
 
           <p className="font-body text-[#931f36] text-sm md:text-lg mt-2 font-semibold">
@@ -67,12 +67,12 @@ const Events = () => {
           </video>
         </div>
 
-         {/* 25 November - Haldi */}
+         {/* 25 January - Haldi */}
         <div className="text-center rounded-xl border border-[#b88f3d]/30 bg-[#b88f3d]/5 px-5 py-8 md:px-8">
           <Flower2 size={30} className="mx-auto mb-4 text-[#931f36]" />
 
           <p className="font-body text-xs uppercase tracking-[0.25em] text-[#b88f3d] mb-3">
-            25 November 2026
+            29 January 2026
           </p>
 
           <h3 className="font-heading italic text-2xl md:text-4xl font-semibold text-[#931f36]">
@@ -90,7 +90,7 @@ const Events = () => {
           </p>
 
           <p className="font-body text-[#3e3e3e] text-sm md:text-base mt-5">
-           Bhuniya&apos;s Residence
+           Chokar Dhani, Raipur, India
           </p>
 
           <p className="font-body text-[#931f36] text-sm md:text-lg mt-2 font-semibold">
@@ -107,12 +107,12 @@ const Events = () => {
           </video>
         </div>
 
-        {/* 25 November - Family Get Together */}
+        {/* 25 January - Family Get Together */}
         <div className="text-center rounded-xl border border-[#b88f3d]/30 bg-[#b88f3d]/5 px-5 py-8 md:px-8">
           <Gem size={30} className="mx-auto mb-4 text-[#931f36]" />
 
           <p className="font-body text-xs uppercase tracking-[0.25em] text-[#b88f3d] mb-3">
-            25 November 2026
+            29 January 2026
           </p>
 
           <h3 className="font-heading italic text-2xl md:text-4xl font-semibold text-[#931f36]">
@@ -131,7 +131,7 @@ const Events = () => {
           </p>
 
           <p className="font-body text-[#3e3e3e] text-sm md:text-base mt-5">
-            Parliament Club, Kolkata - 700096
+            Chokar Dhani, Raipur, India
           </p>
 
           <p className="font-body text-[#931f36] text-sm md:text-lg mt-2 font-semibold">
@@ -149,12 +149,12 @@ const Events = () => {
           </video>
         </div>
 
-        {/* 27 November - Wedding & Reception */}
-        <div className="text-center rounded-xl border border-[#b88f3d]/50 bg-[#b88f3d]/10 px-5 py-8 md:px-8">
+        {/* 27 January - Wedding & Reception */}
+        {/* <div className="text-center rounded-xl border border-[#b88f3d]/50 bg-[#b88f3d]/10 px-5 py-8 md:px-8">
           <Sparkles size={30} className="mx-auto mb-4 text-[#931f36]" />
 
           <p className="font-body text-xs uppercase tracking-[0.25em] text-[#b88f3d] mb-3">
-            27 November 2026
+            27 January 2026
           </p>
 
           <h3 className="font-heading italic text-2xl md:text-4xl font-semibold text-[#931f36]">
@@ -180,7 +180,7 @@ const Events = () => {
             7:00 PM onwards
           </p>
 
-          {/* Wedding Video */}
+          {/* Wedding Video 
           <video
             className="mx-auto h-auto w-full block object-contain rounded-lg mt-6"
             muted
@@ -190,7 +190,7 @@ const Events = () => {
           >
             <source src="/video/reception.mp4" type="video/mp4" />
           </video>
-        </div>
+        </div> */}
       </div>
     </section>
   );

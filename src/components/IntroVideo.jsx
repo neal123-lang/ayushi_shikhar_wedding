@@ -108,8 +108,7 @@ const IntroVideo = ({ onComplete }) => {
           backgroundColor: "#000",
           objectFit: "cover",
         }}
-        src="/video/ayshikbeenascroll.mp4"
-        // poster="/video/video_cover.png"
+        src="/video/Ayushi & Shikhar_Opening video.mp4"
         preload="auto"
         autoPlay={false}
         muted
